@@ -5,11 +5,11 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
-  experimental_useExperiment,
   experimental_usePluginId,
   useBbNavigate,
   useSdk,
 } from "@get-bb/plugin-sdk/app";
+import * as pluginSdk from "@get-bb/plugin-sdk/app";
 import { Button } from "../components/ui/button";
 import type { Messages } from "./messages";
 import {
@@ -23,6 +23,15 @@ import {
   type UpdateJob,
   type UpdateOutcome,
 } from "./update-notice";
+
+/**
+ * Cloudroom's plugin SDK has no such export, and a named import of it fails the
+ * build. Read from the namespace it is `undefined` there, and the version line
+ * is left out (`HAS_UPDATE_API`).
+ */
+const experimental_useExperiment = (pluginSdk as Record<string, unknown>)[
+  "experimental_useExperiment"
+] as (name: string) => boolean;
 
 /**
  * The bb experiment under which Settings → Updates lists plugin updates. While

@@ -269,6 +269,7 @@ export const MENTION_NAME_SELECTOR = [
   MENTION_NAME_LABEL_SELECTOR,
   `${MENTION_ROW_CONTENT} > span[dir="rtl"]`,
   `${MENTION_ROW_CONTENT} > [data-icon="UserRound"]:first-child + .bb-thread-title + span.truncate`,
+  `${MENTION_ROW_CONTENT} > [data-icon="UserRound"]:first-child + .room-thread-title + span.truncate`,
 ].join(", ");
 
 /**
@@ -281,7 +282,7 @@ export const MENTION_NAME_SELECTOR = [
  * "handoff", a provider's "compact", a skill's, a project's, a person's
  * or a plugin's), which no entry may reach. Kept whatever the icon.
  */
-export const MENTION_LABEL_SELECTOR = `${MENTION_ROW_CONTENT} > :first-child + span.truncate:not(.bb-thread-title)`;
+export const MENTION_LABEL_SELECTOR = `${MENTION_ROW_CONTENT} > :first-child + span.truncate:not(.bb-thread-title):not(.room-thread-title)`;
 
 /**
  * The label of a row of the composer's mention menu shaped as a plugin's
@@ -297,7 +298,7 @@ export const MENTION_LABEL_SELECTOR = `${MENTION_ROW_CONTENT} > :first-child + s
  * this shape too: the translator tells a plugin's item by its hint
  * (`mentionPluginRow`).
  */
-export const MENTION_PLUGIN_LABEL_SELECTOR = `${MENTION_ROW_CONTENT}:has(> span.truncate:last-child) > :first-child + span.truncate:not(.bb-thread-title)`;
+export const MENTION_PLUGIN_LABEL_SELECTOR = `${MENTION_ROW_CONTENT}:has(> span.truncate:last-child) > :first-child + span.truncate:not(.bb-thread-title):not(.room-thread-title)`;
 
 /**
  * The subtitle a plugin's mention item may trail with
@@ -309,7 +310,7 @@ export const MENTION_PLUGIN_LABEL_SELECTOR = `${MENTION_ROW_CONTENT}:has(> span.
  * status one of its words: the translator reads that last piece there
  * (`namedByBb`, `mentionTaskSubtitle`, #312).
  */
-export const MENTION_PLUGIN_SUBTITLE_SELECTOR = `${MENTION_ROW_CONTENT} > :first-child + span.truncate:not(.bb-thread-title) + span.truncate:not([dir]):last-child`;
+export const MENTION_PLUGIN_SUBTITLE_SELECTOR = `${MENTION_ROW_CONTENT} > :first-child + span.truncate:not(.bb-thread-title):not(.room-thread-title) + span.truncate:not([dir]):last-child`;
 
 /**
  * A command's description and argument hint in the composer's commands
@@ -2215,11 +2216,14 @@ export const USER_CONTENT_SELECTOR = [
   // the phone's recent threads, child and archived threads. The class is
   // bb's styling hook for the title; its `title` hint is the title as well.
   ".bb-thread-title",
+  ".room-thread-title",
   // The thread's title in the "Thread archived" notification and in its
   // entry in the notification center: a button around the ThreadTitle,
   // whose `title` hint is the title again.
   '[data-testid="app-toast-description"] button:has(> .bb-thread-title)',
+  '[data-testid="app-toast-description"] button:has(> .room-thread-title)',
   '[data-testid="notification-row"] button:has(> .bb-thread-title)',
+  '[data-testid="notification-row"] button:has(> .room-thread-title)',
   // The name in the header of a section in the sidebar ("Today"), with its
   // `title`. bb's own groups ("Pinned", "Threads") carry no section id; the
   // header's buttons ("Collapse Today section") are not `span[title]`.

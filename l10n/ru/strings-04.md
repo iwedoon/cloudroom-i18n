@@ -6,6 +6,41 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Load more | Загрузить ещё | SettingsView, plugin automations (text) | `src/wave2-09.json` |
+| Load more archived threads | Загрузить ещё треды из архива | plugin thread-list (aria-label) | `src/bb-0.50-plugins.json` |
+| Load more threads | Загрузить ещё треды | plugin thread-list, root-compose (aria-label, text) | `src/bb-0.52-01.json` |
+| Load older messages | Загрузить более ранние сообщения | thread-detail (text) | `src/wave2-09.json` |
+| Load the Custom thread list in pages on desktop and mobile when using default sorting and grouping. Pinned threads are always shown. | Загружать пользовательский список тредов по страницам на ПК и телефоне при стандартной сортировке и группировке. Закреплённые треды показываются всегда. | SettingsView (description) | `src/bb-0.52-01.json` |
+| Loaded skill | Навык загружен | plugin provider-claude-code (completed) | `src/wave5.json` |
+| Loaded when needed. Excluded from current usage. | Загружается при необходимости. Не учитывается в текущем расходе. | thread-detail (text) | `src/wave5.json` |
+| Loading | Загрузка | SettingsView, SidebarUpdatesBadge, index +3 (aria-label, text, title) | `core.json` |
+| Loading archived threads… | Загрузка архивных тредов… | SettingsView, plugin thread-list (text) | `src/batch3.json` |
+| Loading author | Загрузка автора | ToolsView (message) | `src/bb-0.50.json` |
+| Loading automation | Загрузка автоматизации | plugin automations (message) | `src/bb-0.50-plugins.json` |
+| Loading automations | Загрузка автоматизаций | plugin automations (message) | `src/wave5.json` |
+| Loading branches... | Загрузка веток... | PluginBranchPicker, plugin environment-git-worktree, plugin environment-project-checkout +1 (text) | `src/wave2-01.json` |
+| Loading branches… | Загрузка веток… | PluginBranchPicker, plugin git (label) | `src/bb-0.50.json` |
+| Loading browser preview | Загрузка превью браузера | plugin browser-automation (aria-label) | `src/bb-0.50-plugins.json` |
+| Loading changes | Загрузка изменений | plugin git (aria-label) | `src/bb-0.50-plugins.json` |
+| Loading commands | Загрузка команд | CommandPaletteDialog (aria-label) | `src/bb-0.50.json` |
+| Loading composer | Загрузка поля ввода | index (aria-label) | `src/bb-0.50.json` |
+| Loading connection settings… | Загрузка настроек подключения… | AddMachineDialog (text) | `src/bb-0.50.json` |
+| Loading context… | Загрузка контекста… | TimelineFileDiffBlock, plugin git (text) | `src/batch3.json` |
+| Loading conversation | Загрузка разговора | plugin-frontend (aria-label) | `src/bb-0.50.json` |
+| Loading diff | Загрузка диффа | plugin git (aria-label) | `src/wave5.json` |
+| Loading document | Загрузка документа | plugin docs (aria-label) | `src/bb-0.50-plugins.json` |
+| Loading earlier activity... | Загрузка более ранней активности... | thread-detail (text) | `src/bb-0.50.json` |
+| Loading embedded HTML | Загрузка встроенного HTML | thread-detail (aria-label) | `src/bb-0.50.json` |
+| Loading environments | Загрузка окружений | root-compose (text, label) | `src/bb-0.50.json` |
+| Loading file preview | Загрузка превью файла | workspace-route (aria-label) | `src/bb-0.50.json` |
+| Loading files... | Загрузка файлов... |  | `src/wave2-09.json` |
+| Loading files… | Загрузка файлов… | plugin monaco-editor (text) | `src/bb-0.50-plugins.json` |
+| Loading folders… | Загрузка папок… | root-compose (message) | `src/bb-0.50.json` |
+| Loading footer customization | Загрузка настроек подвала | index (aria-label) | `src/wave6.json` |
+| Loading grilling | Загрузка grilling |  | `src/wave2-03.json` |
+| Loading handoff | Загрузка handoff |  | `src/wave2-03.json` |
+| Loading hosts… | Загрузка хостов… | plugin keep-awake (text) | `src/bb-0.50-plugins.json` |
+| Loading image | Загрузка изображения | plugin-sdk-thread-members (aria-label) | `src/bb-0.50.json` |
 | Loading image… | Загрузка изображения… | plugin-sdk-thread-members (text) | `src/bb-0.50.json` |
 | Loading implement | Загрузка implement |  | `src/wave2-06.json` |
 | Loading latest messages… | Загрузка последних сообщений… | thread-detail (text) | `src/wave5.json` |
@@ -759,6 +794,7 @@
 | Only a reference is saved — the value stays where it is today. | Сохраняется только ссылка — само значение остаётся там, где лежит. |  | `src/pi-gateways.json` |
 | Only available in the BB desktop app. | Доступно только в приложении BB для ПК. |  | `src/bb-0.50.json` |
 | Only available in the bb desktop app. | Доступно только в приложении bb для ПК. | SettingsView (text) | `src/bb-0.52-01.json` |
+| Only available in the Cloudroom desktop app. | Доступно только в приложении Cloudroom для ПК. |  | `src/cloudroom-brand.json` |
 | Only failures, interruptions, and blockers | Только сбои, прерывания и блокировки | ThreadInfoEntries (description) | `src/bb-0.50.json` |
 | Only from a thread: a header whose value the person types into a masked card, as "Name" or "Name=what it is" | Только из треда: заголовок, значение которого человек вводит в скрытое поле карточки, в виде "Name" или "Name=что это" | plugin mcp-gateway (description) | `src/bb-0.52-02.json` |
 | Only from a thread: propose it for this thread only. The person can change it on the card | Только из треда: предложить его только для этого треда. Человек может изменить это в карточке | plugin mcp-gateway (description) | `src/bb-0.52-02.json` |
@@ -982,41 +1018,5 @@
 | Other machines and your phone connect to bb over these routes. | Другие машины и телефон подключаются к bb по этим маршрутам. | AddMachineDialog (description) | `src/bb-0.51.json` |
 | Other machines cannot reach localhost. Use a domain or shared-network address. | Другие машины не могут достучаться до localhost. Используй домен или адрес в общей сети. | AddMachineDialog (text) | `src/bb-0.50.json` |
 | Other options | Другие варианты |  | `src/batch3.json` |
-| Other requirements | Другие требования | ToolsView (summary) | `src/wave2-06.json` |
-| Other threads get it only if it is switched on for them. | Другие треды получат его, только если его включат для них. | plugin mcp-gateway (cardRow.detail) | `src/bb-0.52-mcp-cards.json` |
-| Other work | Другая работа | plugin workflows (title) | `src/bb-0.50-plugins.json` |
-| Other worktrees | Другие рабочие деревья | plugin storage-retention (text) | `src/bb-0.50-plugins.json` |
-| Other… | Другое… | plugin ask-user-question, plugin provider-codex, plugin provider-pi +1 (text) | `src/wave5.json` |
-| Out of date | Устарело | SettingsView (outdated, text) | `src/wave2-03.json` |
-| Outside of sandbox | Вне песочницы | plugin provider-claude-code (hint, label) | `src/bb-0.50-plugins.json` |
-| Overall limit | Общий лимит | plugin concurrency-limit (title) | `src/bb-0.50-plugins.json` |
-| Overall thread limit | Общий лимит тредов | plugin concurrency-limit (aria-label) | `src/bb-0.50-plugins.json` |
-| Override | Переопределить | ProjectsSettingsSection (text) | `src/bb-0.50.json` |
-| Override GH\_TOKEN | Переопределить GH\_TOKEN | ProjectsSettingsSection (aria-label) | `src/bb-0.50.json` |
-| Overview | Обзор | ToolsView, plugin mcp-gateway (text) | `src/bb-0.50.json` |
-| Overwrite and refresh | Перезаписать и обновить |  | `src/pi-gateways.json` |
-| Overwrite and save | Перезаписать и сохранить |  | `src/pi-gateways.json` |
-| Ownership change completed | Смена владельца завершена |  | `src/wave2-10.json` |
-| Ownership change failed | Не удалось сменить владельца |  | `src/wave2-10.json` |
-| Ownership change … | Смена владельца … |  | `src/wave2-10.json` |
-| Page | Страница | plugin automations (text) | `src/bb-0.50-plugins.json` |
-| Page blocked | Страница заблокирована | BrowserTabDeck (text) | `src/wave2-10.json` |
-| Page unavailable | Страница недоступна | BrowserTabDeck (text) | `src/wave2-10.json` |
-| paid | платно |  | `src/pi-gateways.json` |
-| Paid models will be offered too — picking one spends real money. | Платные модели тоже будут предлагаться — выбрав такую, ты потратишь настоящие деньги. |  | `src/pi-gateways.json` |
-| Pair | Сопрячь | plugin bb-account, plugin connect (text, submitLabel) | `src/bb-0.50-plugins.json` |
-| Pair a machine to run projects and threads on it. | Подключи машину, чтобы запускать на ней проекты и треды. |  | `src/wave2-10.json` |
-| Pair again | Повторить сопряжение |  | `src/wave2-10.json` |
-| Pair again… | Повторить сопряжение… |  | `src/wave2-06.json` |
-| Pair the bb mobile app over bb connect: shows Add mobile device under Remote access and enables bb connect machine-code. | Связать мобильное приложение bb через bb connect: показывает «Добавить мобильное устройство» в разделе «Удалённый доступ» и включает bb connect machine-code. |  | `src/wave3.json` |
-| Pair the new bb | Подключить новый bb |  | `src/wave2-10.json` |
-| Pair your phone | Сопрячь телефон | plugin connect (text) | `src/bb-0.50-plugins.json` |
-| Pairing code | Код сопряжения | PairingScreen, SettingsView, plugin bb-account +1 (aria-label, text, label) | `src/bb-0.50-plugins.json` |
-| Palette | Палитра | SettingsView, plugin-ui, plugin theme-preview +1 (aria-label, label, text +2) | `core.json` |
-| Palettes change bb's colors, including syntax colors in diffs and file previews. Choose a built-in palette or create one from a prompt. | Палитры меняют цвета bb, включая цвета подсветки синтаксиса в диффах и предпросмотрах файлов. Выбери встроенную палитру или создай свою по промпту. | SettingsView, plugin theme-preview (text) | `src/wave3.json` |
-| Pane arrangement | Расположение областей | workspace-route (aria-label) | `src/batch2.json` |
-| Pane IDs must be unique | Идентификаторы областей должны быть уникальными | index (message) | `src/wave2-06.json` |
-| Panel | Панель | thread-detail, workspace-route (label, text) | `src/wave2-06.json` |
-| panel === null ? null : ( | *same as English* |  | `src/wave2-12.json` |
 
 [Index](README.md) · [← Page 3](strings-03.md) · [Page 5 →](strings-05.md)

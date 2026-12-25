@@ -422,7 +422,7 @@ const NAME_STAND_IN = "\uE000";
  */
 const THREAD_LINK = "a[data-sidebar-thread-id]";
 /** bb's ThreadTitle: its `title` is the thread's title as the row shows it. */
-const THREAD_TITLE = ".bb-thread-title";
+const THREAD_TITLE = ".bb-thread-title, .room-thread-title";
 /**
  * The split mini-map in a thread's row (bb 0.52 thread-list `$r` in the
  * row's trailing indicator, while the thread is open in a split pane): its
@@ -440,7 +440,9 @@ const THREAD_SPLIT_MAP = '[data-sidebar-thread-trailing-indicator] svg[role="img
  */
 const PHONE_RECENT_THREAD = "section[data-root-compose-mobile-recents] a[aria-label]";
 /** A recent thread's title on a phone's home screen, and what it holds (`queueRecentThread`). */
-const PHONE_RECENT_TITLE = `${PHONE_RECENT_THREAD} ${THREAD_TITLE}, ${PHONE_RECENT_THREAD} ${THREAD_TITLE} *`;
+const PHONE_RECENT_TITLE = [".bb-thread-title", ".room-thread-title"]
+  .map((title) => `${PHONE_RECENT_THREAD} ${title}, ${PHONE_RECENT_THREAD} ${title} *`)
+  .join(", ");
 /** A project variable's row in Settings → Projects (ProjectsSettingsSection `Ce`, `we`) and its value field. */
 const VARIABLE_ROW = "div.\\@container\\/variable";
 const VARIABLE_VALUE = "div.relative > input[aria-label]";
@@ -566,8 +568,10 @@ const MENTION_PATH_PREFIXES: readonly string[] = ["Folder: ", "Thread storage: "
  * the short one bb shows in a narrow menu), and how bb joins them in the
  * row's hint ("<title> · <project> · <relation>", composer `Wv`).
  */
-const MENTION_THREAD_TITLE = ':scope > div > [data-icon="UserRound"]:first-child + .bb-thread-title';
-const MENTION_THREAD_PROJECT = `${MENTION_THREAD_TITLE} + span.truncate`;
+const MENTION_THREAD_TITLE = ':scope > div > [data-icon="UserRound"]:first-child + .bb-thread-title, :scope > div > [data-icon="UserRound"]:first-child + .room-thread-title';
+const MENTION_THREAD_PROJECT = MENTION_THREAD_TITLE.split(", ")
+  .map((title) => `${title} + span.truncate`)
+  .join(", ");
 const MENTION_THREAD_BADGE = ":scope > div > span.ml-auto span.min-w-0";
 const MENTION_HINT_SEPARATOR = " \u00b7 ";
 /** The actions of a page's header, and the header with its breadcrumb (bb 0.52). */

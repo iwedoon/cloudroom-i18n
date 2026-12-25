@@ -1,0 +1,282 @@
+[
+ {
+  "en": "Add persistent custom instructions to agent tasks on this Cloudroom host.",
+  "ru": "Добавляет постоянные пользовательские инструкции к задачам агентов на хосте Cloudroom."
+ },
+ {
+  "en": "Allow Claude Code to read and write its native auto-memory for Cloudroom threads.",
+  "ru": "Разрешить Claude Code читать и записывать собственную автопамять для тредов Cloudroom."
+ },
+ {
+  "en": "Allow Codex to recall existing memories and generate new memories from Cloudroom threads.",
+  "ru": "Разрешить Codex вспоминать существующие воспоминания и создавать новые из тредов Cloudroom."
+ },
+ {
+  "en": "Bring signed-in sessions from a browser on this machine into the Cloudroom browser, so previews and agent tabs open already logged in.",
+  "ru": "Перенести сессии с выполненным входом из браузера на этой машине в браузер Cloudroom, чтобы превью и вкладки агентов открывались уже авторизованными."
+ },
+ {
+  "en": "Browse GitHub issues and pull requests in Cloudroom, then send them to agents.",
+  "ru": "Просматривай issues и пул-реквесты GitHub в Cloudroom и отправляй их агентам."
+ },
+ {
+  "en": "Channel settings apply to this Cloudroom server. Each browser needs permission. Click a notification to open its thread.",
+  "ru": "Настройки каналов применяются к этому серверу Cloudroom. Каждому браузеру нужно разрешение. Нажми на уведомление, чтобы открыть его тред."
+ },
+ {
+  "en": "Choose automatic activation, Cloudroom's list, or a specific plugin on this device.",
+  "ru": "Выбери автоматическую активацию, список Cloudroom или конкретный плагин на этом устройстве."
+ },
+ {
+  "en": "Choose automatic activation, Cloudroom's viewer, or a specific plugin on this device.",
+  "ru": "Выбери автоматическую активацию, встроенный просмотрщик Cloudroom или конкретный плагин на этом устройстве."
+ },
+ {
+  "en": "Click a shortcut, then press its new keys. Changes sync to every Cloudroom window.",
+  "ru": "Нажми на горячую клавишу, затем нажми новую комбинацию. Изменения синхронизируются во всех окнах Cloudroom."
+ },
+ {
+  "en": "Cloudroom (built-in)",
+  "ru": "Cloudroom (встроенный)"
+ },
+ {
+  "en": "Cloudroom CLI skills",
+  "ru": "Навыки Cloudroom CLI"
+ },
+ {
+  "en": "Cloudroom Community",
+  "ru": "Сообщество Cloudroom"
+ },
+ {
+  "en": "Cloudroom Official",
+  "ru": "Cloudroom Official"
+ },
+ {
+  "en": "Cloudroom couldn’t activate",
+  "ru": "Cloudroom не удалось активировать"
+ },
+ {
+  "en": "Cloudroom hit an error and stopped",
+  "ru": "Cloudroom столкнулся с ошибкой и остановился"
+ },
+ {
+  "en": "Cloudroom notifications are working",
+  "ru": "Уведомления Cloudroom работают"
+ },
+ {
+  "en": "Cloudroom preview",
+  "ru": "Предпросмотр Cloudroom"
+ },
+ {
+  "en": "Cloudroom reads plugin catalogs from these marketplaces. Adding one validates and caches its catalog; it never installs, updates, or runs plugin code.",
+  "ru": "Cloudroom считывает каталоги плагинов из этих маркетплейсов. При добавлении маркетплейса его каталог проверяется и кэшируется; код плагинов при этом никогда не устанавливается, не обновляется и не запускается."
+ },
+ {
+  "en": "Cloudroom update",
+  "ru": "Обновление Cloudroom"
+ },
+ {
+  "en": "Cloudroom update available",
+  "ru": "Доступно обновление Cloudroom"
+ },
+ {
+  "en": "Cloudroom · project",
+  "ru": "Cloudroom · проект"
+ },
+ {
+  "en": "Cloudroom · user",
+  "ru": "Cloudroom · пользователь"
+ },
+ {
+  "en": "Comma-separated \"owner/repo\" list to track in addition to repos discovered from Cloudroom projects.",
+  "ru": "Список «owner/repo» через запятую, который нужно отслеживать в дополнение к репозиториям из проектов Cloudroom."
+ },
+ {
+  "en": "Complete the Configuration section; Cloudroom reloads the plugin after you save.",
+  "ru": "Заполни раздел конфигурации; после сохранения Cloudroom перезагрузит плагин."
+ },
+ {
+  "en": "Configure how machines should connect to this Cloudroom server.",
+  "ru": "Настрой, как машины подключаются к этому серверу Cloudroom."
+ },
+ {
+  "en": "Connect this browser to Cloudroom on this device so it can discover installed editors. Cloudroom only contacts the local helper after you choose Enable; your browser may ask for local network access.",
+  "ru": "Подключи этот браузер к Cloudroom на этом устройстве, чтобы тот мог находить установленные редакторы. Cloudroom обращается к локальному хелперу только после того, как ты выберешь «Включить»; браузер может запросить доступ к локальной сети."
+ },
+ {
+  "en": "Edit files in Cloudroom with the Monaco editor instead of the read-only preview.",
+  "ru": "Редактируй файлы в Cloudroom в редакторе Monaco вместо превью только для чтения."
+ },
+ {
+  "en": "Failed to install the Cloudroom CLI skills.",
+  "ru": "Не удалось установить навыки Cloudroom CLI."
+ },
+ {
+  "en": "Give agents extra instructions and context for tasks on this Cloudroom host.",
+  "ru": "Давай агентам дополнительные инструкции и контекст для задач на этом хосте Cloudroom."
+ },
+ {
+  "en": "Hide Claude Code's native Workflow tool for Cloudroom threads.",
+  "ru": "Скрыть встроенный инструмент Workflow в Claude Code для тредов Cloudroom."
+ },
+ {
+  "en": "Included with Cloudroom",
+  "ru": "Входит в Cloudroom"
+ },
+ {
+  "en": "Included with Cloudroom; disable this plugin instead.",
+  "ru": "Входит в состав Cloudroom; вместо этого отключи этот плагин."
+ },
+ {
+  "en": "Inspect or control the computers Cloudroom runs on.",
+  "ru": "Проверяй компьютеры, на которых работает Cloudroom, и управляй ими."
+ },
+ {
+  "en": "Install Cloudroom CLI skills",
+  "ru": "Установить навыки Cloudroom CLI"
+ },
+ {
+  "en": "Install them into ~/.agents/skills and ~/.claude/skills so agents outside Cloudroom can use the Cloudroom CLI.",
+  "ru": "Установи их в ~/.agents/skills и ~/.claude/skills, чтобы агенты вне Cloudroom могли пользоваться Cloudroom CLI."
+ },
+ {
+  "en": "Only available in the Cloudroom desktop app.",
+  "ru": "Доступно только в приложении Cloudroom для ПК."
+ },
+ {
+  "en": "Palettes change Cloudroom's colors, including syntax colors in diffs and file previews. Choose a built-in palette or create one from a prompt.",
+  "ru": "Палитры меняют цвета Cloudroom, включая цвета подсветки синтаксиса в диффах и предпросмотрах файлов. Выбери встроенную палитру или создай свою по промпту."
+ },
+ {
+  "en": "Personalize how Cloudroom looks and feels.",
+  "ru": "Настраивай внешний вид и ощущения от Cloudroom."
+ },
+ {
+  "en": "Plugin removed from Cloudroom",
+  "ru": "Плагин убран из Cloudroom"
+ },
+ {
+  "en": "Plugins that ship with Cloudroom.",
+  "ru": "Плагины, которые поставляются с Cloudroom."
+ },
+ {
+  "en": "Prevent Codex from starting native subagents so agents use Cloudroom for delegation.",
+  "ru": "Не давать Codex запускать встроенных субагентов, чтобы агенты делегировали через Cloudroom."
+ },
+ {
+  "en": "Preview and validate Cloudroom themes across representative app screens, components, overlays, style tokens, and contrast checks.",
+  "ru": "Проверяй темы Cloudroom на типичных экранах приложения, компонентах, оверлеях, токенах стилей и контрасте."
+ },
+ {
+  "en": "Reload Cloudroom",
+  "ru": "Перезагрузить Cloudroom"
+ },
+ {
+  "en": "Reload the plugin. If it still fails, restart Cloudroom.",
+  "ru": "Перезагрузи плагин. Если ошибка повторяется, перезапусти Cloudroom."
+ },
+ {
+  "en": "Remove from Cloudroom",
+  "ru": "Убрать из Cloudroom"
+ },
+ {
+  "en": "Repositories Cloudroom can work in. Drag to change the order projects appear in the sidebar.",
+  "ru": "Репозитории, в которых может работать Cloudroom. Перетаскивай, чтобы изменить порядок проектов в боковой панели."
+ },
+ {
+  "en": "Restart Cloudroom. If the files are still missing, reinstall Cloudroom.",
+  "ru": "Перезапусти Cloudroom. Если файлы по-прежнему отсутствуют, переустанови Cloudroom."
+ },
+ {
+  "en": "Run Cloudroom threads with ACP agents (supports Cursor, opencode, omp and more).",
+  "ru": "Ведёт треды Cloudroom на агентах ACP (поддерживаются Cursor, opencode, omp и другие)."
+ },
+ {
+  "en": "Run Cloudroom threads with Claude Code.",
+  "ru": "Ведёт треды Cloudroom на Claude Code."
+ },
+ {
+  "en": "Run Cloudroom threads with Codex.",
+  "ru": "Ведёт треды Cloudroom на Codex."
+ },
+ {
+  "en": "Run Cloudroom threads with Pi.",
+  "ru": "Ведёт треды Cloudroom на Pi."
+ },
+ {
+  "en": "Run this command on the machine you want to add. It installs Cloudroom and keeps the machine connected to this server.",
+  "ru": "Выполни эту команду на машине, которую хочешь добавить. Она установит Cloudroom и будет держать машину подключённой к этому серверу."
+ },
+ {
+  "en": "Sent a Cloudroom system message",
+  "ru": "Отправлено системное сообщение Cloudroom"
+ },
+ {
+  "en": "Ships with Cloudroom",
+  "ru": "В комплекте с Cloudroom"
+ },
+ {
+  "en": "Show system notifications while Cloudroom is open in a browser. Each browser needs notification permission.",
+  "ru": "Показывать системные уведомления, пока Cloudroom открыт в браузере. Каждому браузеру нужно разрешение на уведомления."
+ },
+ {
+  "en": "Show system notifications while the Cloudroom desktop app is running.",
+  "ru": "Показывать системные уведомления, пока работает приложение Cloudroom для ПК."
+ },
+ {
+  "en": "Syntax highlighting and gutters from the Cloudroom code theme.",
+  "ru": "Подсветка синтаксиса и поля из темы кода Cloudroom."
+ },
+ {
+  "en": "The in-app web browser runs in the Cloudroom desktop app. Open this thread there to browse the web.",
+  "ru": "Встроенный веб-браузер работает в приложении Cloudroom для ПК. Открой этот тред в нем для просмотра веб-страниц."
+ },
+ {
+  "en": "The standard Cloudroom look",
+  "ru": "Стандартный вид Cloudroom"
+ },
+ {
+  "en": "This plugin version isn't compatible with your version of Cloudroom.",
+  "ru": "Эта версия плагина несовместима с твоей версией Cloudroom."
+ },
+ {
+  "en": "Understand, inspect, build, or debug Cloudroom and its plugin surfaces.",
+  "ru": "Изучай, исследуй, создавай и отлаживай Cloudroom и его точки расширения для плагинов."
+ },
+ {
+  "en": "Unified and split diffs from the Cloudroom code theme.",
+  "ru": "Единые и раздельные диффы из темы кода Cloudroom."
+ },
+ {
+  "en": "Update Cloudroom",
+  "ru": "Обновить Cloudroom"
+ },
+ {
+  "en": "Update Cloudroom to install this plugin",
+  "ru": "Обнови Cloudroom, чтобы установить этот плагин"
+ },
+ {
+  "en": "Update Cloudroom to load a compatible bundled plugin.",
+  "ru": "Обнови Cloudroom для загрузки совместимого встроенного плагина."
+ },
+ {
+  "en": "Updates with Cloudroom",
+  "ru": "Обновляется вместе с Cloudroom"
+ },
+ {
+  "en": "What new threads in this project start with. Cloudroom remembers the last options you used here.",
+  "ru": "С каких параметров начинаются новые треды в этом проекте. Cloudroom запоминает последние параметры, которые ты здесь использовал."
+ },
+ {
+  "en": "Which profile's cookies should be copied into the Cloudroom browser?",
+  "ru": "Cookies какого профиля скопировать в браузер Cloudroom?"
+ },
+ {
+  "en": "Work with shells and command-line programs inside Cloudroom.",
+  "ru": "Работай с оболочками и программами командной строки внутри Cloudroom."
+ },
+ {
+  "en": "Your browser blocked access to Cloudroom on this device. Allow local network access for this site in browser settings, then reload Cloudroom.",
+  "ru": "Браузер заблокировал доступ к Cloudroom на этом устройстве. Разреши этому сайту доступ к локальной сети в настройках браузера, затем перезагрузи Cloudroom."
+ }
+]

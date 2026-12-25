@@ -50,9 +50,9 @@ generated from the dictionary files named in the column File by
 
 | Strings | Count |
 |---|---|
-| translated | 6553 |
+| translated | 6622 |
 | kept in English on purpose | 106 |
-| same as English | 186 |
+| same as English | 187 |
 | not used: sentence fragment | 9 |
 | no translation of its own, but shown through a related entry or a template | 0 |
 | templates | 862 |
@@ -69,13 +69,13 @@ In alphabetical order of the English text.
 
 | Page | From | To |
 |---|---|---|
-| [1](strings-01.md) | % left | Clear shortcut for Open server settings |
-| [2](strings-02.md) | Clear shortcut for Open settings | Expand Pinned section |
-| [3](strings-03.md) | Expand queued messages | Loading image |
-| [4](strings-04.md) | Loading image… | panel === null ? null : ( |
-| [5](strings-05.md) | Panel tab | Sawyer’s MacBook Pro |
-| [6](strings-06.md) | Scan | This desktop app |
-| [7](strings-07.md) | This device | 🧠 Extended |
+| [1](strings-01.md) | % left | Clear shortcut for Focus location |
+| [2](strings-02.md) | Clear shortcut for Focus next chat pane | Every thread in that project can use it. |
+| [3](strings-03.md) | Every thread in the project is affected. | Load microphones |
+| [4](strings-04.md) | Load more | Other options |
+| [5](strings-05.md) | Other requirements | Running tool: |
+| [6](strings-06.md) | Running tool: run\_command | The thread's name, renamed in place. |
+| [7](strings-07.md) | The timeline stays at the bottom: | 🧠 Extended |
 
 ## Templates
 

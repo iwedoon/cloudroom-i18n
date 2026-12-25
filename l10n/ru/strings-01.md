@@ -199,6 +199,7 @@
 | Add mobile device | Добавить мобильное устройство | plugin connect (text) | `src/bb-0.50-plugins.json` |
 | Add on a machine | Добавить на машину |  | `src/batch2.json` |
 | Add persistent custom instructions to agent tasks on this bb host. | Добавляет постоянные пользовательские инструкции к задачам агентов на хосте bb. | marketplace, plugin custom-instructions (description, manifest.description) | `core.json` |
+| Add persistent custom instructions to agent tasks on this Cloudroom host. | Добавляет постоянные пользовательские инструкции к задачам агентов на хосте Cloudroom. |  | `src/cloudroom-brand.json` |
 | Add plugin | Добавить плагин | ToolsView (text) | `src/wave2-07.json` |
 | Add preset | Добавить пресет | plugin environment-modal-sandbox (text) | `src/bb-0.50-plugins.json` |
 | Add project | Добавить проект | ProjectPathDialog (text) | `src/wave2-01.json` |
@@ -332,7 +333,9 @@
 | All your machines connect to one central bb server, where your threads and settings are stored. Choose a machine that can stay awake and online to run the server. | Все твои машины подключаются к одному центральному серверу bb, где хранятся твои треды и настройки. Выбери машину, которая может не спать и быть в сети, чтобы запустить сервер. | SettingsView (text) | `src/wave5.json` |
 | Allow | Разрешить | plugin provider-codex (text) | `src/bb-0.50-plugins.json` |
 | Allow Claude Code to read and write its native auto-memory for bb threads. | Разрешить Claude Code читать и записывать собственную автопамять для тредов bb. | plugin provider-claude-code (description) | `src/bb-0.50-plugins.json` |
+| Allow Claude Code to read and write its native auto-memory for Cloudroom threads. | Разрешить Claude Code читать и записывать собственную автопамять для тредов Cloudroom. |  | `src/cloudroom-brand.json` |
 | Allow Codex to recall existing memories and generate new memories from bb threads. | Разрешить Codex вспоминать существующие воспоминания и создавать новые из тредов bb. | plugin provider-codex (description) | `src/bb-0.50-plugins.json` |
+| Allow Codex to recall existing memories and generate new memories from Cloudroom threads. | Разрешить Codex вспоминать существующие воспоминания и создавать новые из тредов Cloudroom. |  | `src/cloudroom-brand.json` |
 | Allow faster service tiers | Разрешать более быстрые сервисные уровни | SettingsView, thread-detail (aria-label, label, title) | `src/wave5.json` |
 | Allow for session | Разрешить на сессию | thread-detail (text) | `src/wave2-02.json` |
 | Allow for this session | Разрешить на эту сессию | plugin provider-codex (text) | `src/bb-0.50-plugins.json` |
@@ -679,11 +682,13 @@
 | Brian Lovin | *kept in English on purpose* |  | `src/wave2-04.json` |
 | Bring a thread in cold storage back into bb | Вернуть тред из холодного хранилища в bb | plugin storage-retention (summary) | `src/bb-0.51.json` |
 | Bring signed-in sessions from a browser on this machine into the BB browser, so previews and agent tabs open already logged in. | Перенести сессии с выполненным входом из браузера на этой машине в браузер BB, чтобы превью и вкладки агентов открывались уже авторизованными. |  | `src/bb-0.50.json` |
+| Bring signed-in sessions from a browser on this machine into the Cloudroom browser, so previews and agent tabs open already logged in. | Перенести сессии с выполненным входом из браузера на этой машине в браузер Cloudroom, чтобы превью и вкладки агентов открывались уже авторизованными. |  | `src/cloudroom-brand.json` |
 | Bring their signed-in sessions into the bb browser so previews and agent tabs open logged in. | Переносит их сессии с выполненным входом в браузер bb, чтобы превью и вкладки агентов открывались уже авторизованными. | SettingsView (description) | `src/bb-0.52-01.json` |
 | Bring this machine online to change its folder. | Подключи эту машину к сети, чтобы сменить её папку. | ProjectDetailSettingsView (text) | `src/bb-0.50.json` |
 | Browse | Обзор | index, plugin automations, plugin skills +1 (text, label, title) | `src/batch2.json` |
 | Browse agent skills from skills.sh and manage the skills available to your agents in bb. | Просматривай навыки агентов из skills.sh и управляй навыками своих агентов в bb. | marketplace, plugin skills (description, manifest.description) | `src/bb-0.52-01.json` |
 | Browse GitHub issues and pull requests in BB, then send them to agents. | Просматривай issues и пул-реквесты GitHub в BB и отправляй их агентам. | marketplace, plugin github (description, manifest.description) | `src/wave2-02.json` |
+| Browse GitHub issues and pull requests in Cloudroom, then send them to agents. | Просматривай issues и пул-реквесты GitHub в Cloudroom и отправляй их агентам. |  | `src/cloudroom-brand.json` |
 | Browse plugins | Каталог плагинов | ToolsView, index (text, label) | `core.json` |
 | Browse skills | Каталог навыков | plugin skills (label) | `core.json` |
 | Browse the bb plugin API as an annotated map of the product. | Просматривай API плагинов bb как аннотированную карту продукта. | marketplace, plugin plugin-api-docs (description, manifest.description) | `src/bb-0.50-plugins.json` |
@@ -800,6 +805,7 @@
 | Changing an MCP connection | Изменение MCP-подключения | plugin mcp-gateway (pending) | `src/bb-0.52-02.json` |
 | Changing the AI service failed | Не удалось сменить ИИ-сервис | SettingsView (text) | `src/bb-0.50.json` |
 | Channel settings apply to this bb server. Each browser needs permission. Click a notification to open its thread. | Настройки каналов применяются к этому серверу bb. Каждому браузеру нужно разрешение. Нажми на уведомление, чтобы открыть его тред. | plugin push-notifications (text) | `src/bb-0.50-plugins.json` |
+| Channel settings apply to this Cloudroom server. Each browser needs permission. Click a notification to open its thread. | Настройки каналов применяются к этому серверу Cloudroom. Каждому браузеру нужно разрешение. Нажми на уведомление, чтобы открыть его тред. |  | `src/cloudroom-brand.json` |
 | Chat with other bb users and follow development on GitHub. | Общайся с другими пользователями bb и следи за разработкой на GitHub. |  | `core.json` |
 | ChatGPT through Account Pooler | ChatGPT через Account Pooler | plugin bb-harness (name) | `src/bb-0.52-harness.json` |
 | Chats shown per project | Чатов на проект |  | `src/wave5.json` |
@@ -903,6 +909,8 @@
 | Choose answer 9 | Выбрать вариант 9 |  | `src/wave3.json` |
 | Choose automatic activation, BB's list, or a specific plugin on this device. | Выбери автоматическую активацию, список BB или конкретный плагин на этом устройстве. |  | `src/wave2-04.json` |
 | Choose automatic activation, BB's viewer, or a specific plugin on this device. | Выбери автоматическую активацию, встроенный просмотрщик BB или конкретный плагин на этом устройстве. |  | `src/wave2-04.json` |
+| Choose automatic activation, Cloudroom's list, or a specific plugin on this device. | Выбери автоматическую активацию, список Cloudroom или конкретный плагин на этом устройстве. |  | `src/cloudroom-brand.json` |
+| Choose automatic activation, Cloudroom's viewer, or a specific plugin on this device. | Выбери автоматическую активацию, встроенный просмотрщик Cloudroom или конкретный плагин на этом устройстве. |  | `src/cloudroom-brand.json` |
 | Choose dispatch preset | Выбрать пресет dispatch | plugin tasks (aria-label) | `src/wave5.json` |
 | Choose each option only once. | Выбери каждый вариант только один раз. | plugin-frontend (text) | `src/bb-0.50-plugins.json` |
 | Choose environment | Выбрать окружение | root-compose (compactModeLabel, modeLabel) | `src/bb-0.51.json` |
@@ -1014,13 +1022,5 @@
 | Clear shortcut for Cycle reasoning effort forward | Очистить горячую клавишу для «Увеличить уровень рассуждения» |  | `src/wave2-05.json` |
 | Clear shortcut for Focus composer | Очистить горячую клавишу для «Фокус на поле ввода» |  | `src/wave2-05.json` |
 | Clear shortcut for Focus location | Очистить горячую клавишу для «Фокус на строке расположения» |  | `src/wave2-05.json` |
-| Clear shortcut for Focus next chat pane | Очистить горячую клавишу для «Фокус на следующей области чата» |  | `src/wave2-05.json` |
-| Clear shortcut for Focus previous chat pane | Очистить горячую клавишу для «Фокус на предыдущей области чата» |  | `src/wave2-05.json` |
-| Clear shortcut for New panel tab | Очистить горячую клавишу для «Новая вкладка панели» |  | `src/wave2-05.json` |
-| Clear shortcut for New thread | Очистить горячую клавишу для «Новый тред» |  | `src/wave2-05.json` |
-| Clear shortcut for New window | Очистить горячую клавишу для «Новое окно» |  | `src/wave2-05.json` |
-| Clear shortcut for Next thread | Очистить горячую клавишу для «Следующий тред» |  | `src/wave2-05.json` |
-| Clear shortcut for Open in preferred app | Очистить горячую клавишу для «Открыть в предпочитаемом приложении» |  | `src/wave2-05.json` |
-| Clear shortcut for Open server settings | Очистить горячую клавишу для «Открыть настройки сервера» |  | `src/wave2-05.json` |
 
 [Index](README.md) · [Page 2 →](strings-02.md)
