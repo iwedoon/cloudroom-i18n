@@ -6,6 +6,27 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Restore split | Восстановить разделение | workspace-route (text) | `src/bb-0.50.json` |
+| Restore the folder, then reload. | Восстанови папку и перезагрузи. | ToolsView (text) | `src/bb-0.50.json` |
+| Restore workspace | Восстановить рабочее пространство |  | `src/bb-0.50.json` |
+| Restored | Восстановлен |  | `src/cloudroom.json` |
+| Restoring Personal folder… | Восстановление личной папки… |  | `src/bb-0.52-setup.json` |
+| Restoring Project checkout… | Восстановление рабочей копии проекта… |  | `src/bb-0.52-setup.json` |
+| Restoring the sandbox… | Восстановление песочницы… | plugin environment-modal-sandbox (report.step) | `src/bb-0.52-03.json` |
+| Restoring Worktree… | Восстановление рабочего дерева… |  | `src/bb-0.52-setup.json` |
+| Restoring... | Восстановление... | thread-detail (pendingLabel) | `src/bb-0.50.json` |
+| Restoring… | Восстановление… | thread-unarchive-button (text) | `src/bb-0.50.json` |
+| Result | Результат | plugin workflows (text) | `src/bb-0.50-plugins.json` |
+| Results | Результаты |  | `src/cloudroom.json` |
+| Results from | Результаты из |  | `src/cloudroom.json` |
+| Results pagination | Постраничная навигация по результатам | plugin automations (aria-label) | `src/wave2-10.json` |
+| Resume | Возобновить | MachineRenameDialog, plugin git, thread-detail (text, label) | `src/bb-0.50.json` |
+| Resume after bb restarted | Продолжить после перезапуска bb |  | `src/bb-0.52-templates.json` |
+| Resume all | Возобновить все |  | `src/cloudroom.json` |
+| Resume automation | Возобновить автоматизацию | plugin automations (label) | `src/bb-0.50-plugins.json` |
+| Resume company logos | Продолжить показ логотипов |  | `src/wave2-10.json` |
+| Resume Goal | Возобновить цель |  | `src/cloudroom.json` |
+| Resume interrupted threads after a restart | Возобновлять прерванные треды после перезапуска | SettingsView (aria-label, label) | `src/bb-0.50.json` |
 | Resume Local threads that died when your internet dropped, as soon as it is back. | Возобновляет локальные треды, оборвавшиеся без интернета, как только он вернётся. |  | `src/cloudroom.json` |
 | Resume the loop. | Возобнови цикл. |  | `src/cloudroom.json` |
 | Resume threads interrupted by an update, crash or restart, and tell the agent what was cut off. Queued messages send afterward. | Возобновлять треды, прерванные обновлением, сбоем или перезапуском, и сообщать агенту, что было прервано. Сообщения из очереди отправляются после этого. | SettingsView (description) | `src/bb-0.50.json` |
@@ -47,8 +68,10 @@
 | Retrying update… | Повтор обновления… | MachineRenameDialog (label) | `src/wave2-10.json` |
 | Retrying voice message | Повторяем голосовое сообщение |  | `src/cloudroom.json` |
 | Retrying… | Повтор… | MachineSettingsView, SettingsView, plugin-frontend +1 (text) | `src/bb-0.50.json` |
+| Return from Settings, Plugins, or Skills to the app. | Вернуться в приложение из настроек, плагинов или навыков. |  | `src/cloudroom-extra.json` |
 | Return from Settings, Plugins, Skills, or a plugin page with its own sidebar to the app. | Вернуться из «Настроек», «Плагинов», «Навыков» или страницы плагина со своей боковой панелью в приложение. | app-command-metadata (text) | `src/wave5.json` |
 | Return to commands | Вернуться к командам | CommandPaletteDialog (clearLabel) | `src/bb-0.50.json` |
+| Return to the previous screen, usually your last thread. | Вернуться на предыдущий экран, обычно к последнему треду. |  | `src/cloudroom-extra.json` |
 | Returned structured output | Структурированный вывод возвращён | plugin provider-claude-code (completed) | `src/bb-0.50-plugins.json` |
 | Returned structured result | Структурированный результат возвращён | plugin workflows (completed) | `src/bb-0.50-plugins.json` |
 | Returning structured output | Возвращает структурированный вывод | plugin provider-claude-code (pending) | `src/bb-0.50-plugins.json` |
@@ -384,6 +407,7 @@
 | Search | Поиск | SettingsSidebar, index, plugin tasks +1 (placeholder, search, text) | `core.json` |
 | Search agents | Поиск агентов | plugin provider-acp (aria-label, placeholder) | `src/bb-0.50-plugins.json` |
 | Search and run bb commands from the keyboard. | Ищи и запускай команды bb с клавиатуры. | app-command-metadata (text) | `src/wave2-10.json` |
+| Search and run Cloudroom commands from the keyboard. | Искать и запускать команды Cloudroom с клавиатуры. |  | `src/cloudroom-extra.json` |
 | Search archived threads | Поиск по архивным тредам | SettingsView (aria-label) | `core.json` |
 | Search archived threads… | Поиск по архивным тредам… | SettingsView (placeholder) | `core.json` |
 | Search automations | Поиск автоматизаций | plugin automations (searchPlaceholder) | `core.json` |
@@ -842,6 +866,7 @@
 | Shown as text · from Word | Показано как текст · из Word |  | `src/cloudroom.json` |
 | Shows a plugin picker in the message, with the directive text, until you pick a plugin. | Показывает в сообщении выбор плагина и текст директивы, пока ты не выберешь плагин. | PluginChoiceSettings (description) | `src/bb-0.51.json` |
 | Shows a quiet delegate offer when a learning covers what an agent asks. Paid plans (\~1 credit or less). | Тихо предлагает поручить дело, когда урок покрывает вопрос агента. Платные планы (около 1 кредита или меньше). |  | `src/cloudroom.json` |
+| Shows a small ∞ next to threads a loop started, in the sidebar. | Показывает маленький знак ∞ в боковой панели рядом с тредами, которые запустил цикл. |  | `src/cloudroom-extra.json` |
 | Shows an Archived line at the bottom of the sidebar. Click it to browse and restore archived threads. | Показывает строку «Архив» внизу боковой панели. Нажми на неё, чтобы смотреть и восстанавливать треды. |  | `src/cloudroom.json` |
 | Shows information above the thread composer. | Показывает информацию над полем ввода треда. | ToolsView (text) | `src/wave2-07.json` |
 | Shows the directive's source text. | Показывает исходный текст директивы. | PluginChoiceSettings (description) | `src/bb-0.51.json` |
@@ -985,30 +1010,5 @@
 | Signing you in… | Выполняем вход… |  | `src/cloudroom.json` |
 | Signs out and hides it | Выйдет из аккаунта и скроет его |  | `src/cloudroom.json` |
 | Signs this bb in to your getbb.app account and holds its server credential for remote access and hosted services. | Входит в getbb.app от имени этого bb и хранит учётные данные для удалённого доступа и облачных сервисов. | marketplace, plugin bb-account (description, manifest.description) | `src/wave5.json` |
-| Simplify sweep | Проверка на упрощение |  | `src/cloudroom.json` |
-| Single pin | Один закрепленный |  | `src/cloudroom.json` |
-| Singleton context-management group has no message | В синглтон-группе управления контекстом нет сообщения |  | `src/wave3.json` |
-| Site address | Адрес сайта |  | `src/cloudroom.json` |
-| Site options | Параметры сайта |  | `src/cloudroom.json` |
-| Site updated | Сайт обновлён |  | `src/cloudroom.json` |
-| Sites | Сайты |  | `src/cloudroom.json` |
-| Sites \& files | Сайты и файлы |  | `src/cloudroom.json` |
-| Size | Размер | plugin storage-retention (text) | `src/bb-0.50-plugins.json` |
-| Size preset | Пресет размера | plugin environment-modal-sandbox (text) | `src/bb-0.50-plugins.json` |
-| Skill | Навык | index, plugin skills (text) | `src/bb-0.50.json` |
-| Skill categories | Категории навыков |  | `src/cloudroom.json` |
-| Skill Cleanup | Очистка навыков |  | `src/cloudroom.json` |
-| Skill creator skill | Навык создания навыков | plugin bb-guide (label) | `src/bb-0.50-plugins.json` |
-| Skill install did not finish | Установка навыка не завершилась | index (text) | `src/bb-0.50.json` |
-| Skill name | Название навыка | plugin skills (label) | `src/batch4.json` |
-| Skill not found. | Навык не найден. | plugin skills (message) | `src/wave2-04.json` |
-| Skill suggestions | Подсказки навыков |  | `src/cloudroom.json` |
-| Skill this plugin adds to your agents | Навык, который этот плагин добавляет твоим агентам | server (capabilitySummary.detail) | `src/bb-0.52-capabilities.json` |
-| Skill usage by day | Расход навыков по дням |  | `src/cloudroom.json` |
-| Skills | Навыки | SettingsView, marketplace, plugin-frontend +3 (text, displayName, firstParty +4) | `core.json` |
-| Skills and portable agent settings sync automatically. | Навыки и переносимые настройки агентов синхронизируются автоматически. |  | `src/cloudroom.json` |
-| Skills newer than this window are never flagged. | Навыки новее этого срока никогда не помечаются. |  | `src/cloudroom.json` |
-| Skills options | Опции навыков |  | `src/wave6.json` |
-| Skills panel options | Параметры панели навыков |  | `src/bb-0.52-templates.json` |
 
 [Index](README.md) · [← Page 7](strings-07.md) · [Page 9 →](strings-09.md)

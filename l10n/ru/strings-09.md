@@ -6,6 +6,31 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Simplify sweep | Проверка на упрощение |  | `src/cloudroom.json` |
+| Single pin | Один закрепленный |  | `src/cloudroom.json` |
+| Singleton context-management group has no message | В синглтон-группе управления контекстом нет сообщения |  | `src/wave3.json` |
+| Site address | Адрес сайта |  | `src/cloudroom.json` |
+| Site options | Параметры сайта |  | `src/cloudroom.json` |
+| Site updated | Сайт обновлён |  | `src/cloudroom.json` |
+| Sites | Сайты |  | `src/cloudroom.json` |
+| Sites \& files | Сайты и файлы |  | `src/cloudroom.json` |
+| Size | Размер | plugin storage-retention (text) | `src/bb-0.50-plugins.json` |
+| Size preset | Пресет размера | plugin environment-modal-sandbox (text) | `src/bb-0.50-plugins.json` |
+| Skill | Навык | index, plugin skills (text) | `src/bb-0.50.json` |
+| Skill categories | Категории навыков |  | `src/cloudroom.json` |
+| Skill Cleanup | Очистка навыков |  | `src/cloudroom.json` |
+| Skill creator skill | Навык создания навыков | plugin bb-guide (label) | `src/bb-0.50-plugins.json` |
+| Skill install did not finish | Установка навыка не завершилась | index (text) | `src/bb-0.50.json` |
+| Skill name | Название навыка | plugin skills (label) | `src/batch4.json` |
+| Skill not found. | Навык не найден. | plugin skills (message) | `src/wave2-04.json` |
+| Skill suggestions | Подсказки навыков |  | `src/cloudroom.json` |
+| Skill this plugin adds to your agents | Навык, который этот плагин добавляет твоим агентам | server (capabilitySummary.detail) | `src/bb-0.52-capabilities.json` |
+| Skill usage by day | Расход навыков по дням |  | `src/cloudroom.json` |
+| Skills | Навыки | SettingsView, marketplace, plugin-frontend +3 (text, displayName, firstParty +4) | `core.json` |
+| Skills and portable agent settings sync automatically. | Навыки и переносимые настройки агентов синхронизируются автоматически. |  | `src/cloudroom.json` |
+| Skills newer than this window are never flagged. | Навыки новее этого срока никогда не помечаются. |  | `src/cloudroom.json` |
+| Skills options | Опции навыков |  | `src/wave6.json` |
+| Skills panel options | Параметры панели навыков |  | `src/bb-0.52-templates.json` |
 | Skills used | Использовано навыков |  | `src/cloudroom.json` |
 | Skills view | Вид навыков |  | `src/cloudroom.json` |
 | Skills, open in split | Навыки, открыто рядом |  | `src/bb-0.52-templates.json` |
@@ -325,6 +350,7 @@
 | Switch bridged threads back to their original agent on the next turn after reset. | После сброса лимита на следующем ходу возвращать переведенные треды к исходному агенту. |  | `src/cloudroom.json` |
 | Switch changed files bucket | Переключить список изменённых файлов |  | `src/batch2.json` |
 | Switch Cloud account | Сменить аккаунт облака |  | `src/cloudroom.json` |
+| Switch Cloudroom to light mode | Переключить Cloudroom на светлую тему |  | `src/cloudroom-extra.json` |
 | Switch environment | Сменить окружение |  | `src/cloudroom.json` |
 | Switch Google account | Сменить аккаунт Google |  | `src/cloudroom.json` |
 | Switch in one click — nothing is lost. | Переключись одним кликом — ничего не потеряется. |  | `src/cloudroom.json` |
@@ -981,31 +1007,5 @@
 | thread.id)); const threadIdsWithChildren = new Set | *same as English* |  | `src/wave2-12.json` |
 | Threads | Треды | CommandPaletteBody, CommandPaletteDialog, SettingsView +8 (aria-label, bucket, text +4) | `core.json` |
 | Threads \& editing | Треды и редактирование |  | `src/wave5.json` |
-| Threads actions | Действия с разделом «Треды» |  | `core.json` |
-| Threads an agent starts stay folded under their main thread in the sidebar. | Треды, запущенные агентом, свернуты под его основным тредом в боковой панели. |  | `src/cloudroom.json` |
-| Threads archived | Треды перенесены в архив | index (text) | `src/bb-0.50.json` |
-| threads fetch the composer's data and runtime alongside the page instead of after it, and code only some plugins use no longer delays the composer and sidebar. After a reload, the open panel tab's plugin loads first. | треды получают данные и рантайм поля ввода вместе со страницей, а не после неё, и код, нужный лишь части плагинов, больше не задерживает поле ввода и боковую панель. После перезагрузки плагин открытой вкладки панели грузится первым. |  | `src/wave5.json` |
-| Threads in this section will move back to Threads. | Треды из этого раздела вернутся в «Треды». | plugin thread-list (description) | `src/bb-0.50-plugins.json` |
-| Threads in this section will move back to Unorganized. | Треды из этой секции переместятся обратно в «Без категории». |  | `src/wave2-07.json` |
-| Threads since | Треды с |  | `src/cloudroom.json` |
-| Threads that use its models will say so and wait until someone signs in again. | Треды, которые используют его модели, сообщат об этом и будут ждать, пока кто-нибудь снова не войдёт. | plugin bb-harness (text) | `src/bb-0.52-04.json` |
-| Threads unavailable | Треды недоступны | plugin thread-list (message) | `src/wave2-07.json` |
-| Threads using the most storage | Треды, занимающие больше всего места | plugin storage-retention (title) | `src/bb-0.50-plugins.json` |
-| Threads · Archived | Треды · Архив | index (text) | `src/bb-0.50.json` |
-| Threads — contains a thread open in split | Треды — есть тред, открытый рядом |  | `src/bb-0.52-templates.json` |
-| Throughput | Пропускная способность | ToolsView (text) | `src/batch4.json` |
-| throws. Reproduced. | падает с ошибкой. Воспроизведено. |  | `src/wave2-12.json` |
-| Tick at least one model | Отметь хотя бы одну модель |  | `src/pi-gateways.json` |
-| Tier | Уровень | plugin tasks (text) | `src/bb-0.50-plugins.json` |
-| Tighten bloated skills (AI) | Сокращать раздутые навыки (ИИ) |  | `src/cloudroom.json` |
-| Tightening the type so | Уточняем тип, чтобы |  | `src/wave2-11.json` |
-| Time | Время | QueuedMessagesList, plugin scheduled-send (text) | `src/bb-0.50.json` |
-| Time in Cloudroom | Время в Cloudroom |  | `src/cloudroom.json` |
-| Time range | Период |  | `src/cloudroom.json` |
-| Timed out | Время ожидания истекло | thread-and-compose (text) | `src/bb-0.50.json` |
-| Timeline image preview | Превью изображения в ленте | thread-detail (title) | `src/bb-0.50.json` |
-| Timeline windowing | Оконный режим ленты |  | `src/wave2-07.json` |
-| times in 2 weeks | раз за 2 недели |  | `src/cloudroom.json` |
-| Tint browser tabs to tell instances apart. | Подкрашивай вкладки браузера, чтобы различать окна. | SettingsView, plugin theme-preview (description, text) | `src/wave2-07.json` |
 
 [Index](README.md) · [← Page 8](strings-08.md) · [Page 10 →](strings-10.md)

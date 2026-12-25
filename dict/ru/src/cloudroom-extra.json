@@ -1,0 +1,106 @@
+[
+ {
+  "en": "Switch Cloudroom to light mode",
+  "ru": "Переключить Cloudroom на светлую тему"
+ },
+ {
+  "en": "Shows a small ∞ next to threads a loop started, in the sidebar.",
+  "ru": "Показывает маленький знак ∞ в боковой панели рядом с тредами, которые запустил цикл."
+ },
+ {
+  "en": "Last thread in project",
+  "ru": "Последний тред проекта"
+ },
+ {
+  "en": "Open the bottom visible sidebar thread in the active project.",
+  "ru": "Открыть нижний видимый тред активного проекта в боковой панели."
+ },
+ {
+  "en": "Last pinned thread",
+  "ru": "Последний закреплённый тред"
+ },
+ {
+  "en": "Open the bottom thread in the Pinned section.",
+  "ru": "Открыть нижний тред в разделе «Закреплённые»."
+ },
+ {
+  "en": "Search and run Cloudroom commands from the keyboard.",
+  "ru": "Искать и запускать команды Cloudroom с клавиатуры."
+ },
+ {
+  "en": "Open another Cloudroom desktop window.",
+  "ru": "Открыть ещё одно окно Cloudroom."
+ },
+ {
+  "en": "Return from Settings, Plugins, or Skills to the app.",
+  "ru": "Вернуться в приложение из настроек, плагинов или навыков."
+ },
+ {
+  "en": "Return to the previous screen, usually your last thread.",
+  "ru": "Вернуться на предыдущий экран, обычно к последнему треду."
+ },
+ {
+  "en": "Go forward to the screen you just left.",
+  "ru": "Перейти вперёд, на экран, с которого ты вернулся."
+ },
+ {
+  "en": "Open Cloudroom settings.",
+  "ru": "Открыть настройки Cloudroom."
+ },
+ {
+  "en": "Open settings to add or manage Cloudroom servers.",
+  "ru": "Открыть настройки, чтобы добавить серверы Cloudroom или управлять ими."
+ },
+ {
+  "en": "Check for Cloudroom updates now.",
+  "ru": "Проверить обновления Cloudroom сейчас."
+ },
+ {
+  "en": "Open the desktop log viewer for the Cloudroom server and host daemon.",
+  "ru": "Открыть просмотр логов сервера Cloudroom и демона хоста."
+ },
+ {
+  "en": "Queue until subagents finish",
+  "ru": "В очередь до завершения субагентов"
+ },
+ {
+  "en": "Queue the message and send it after the thread and all of its subagents finish.",
+  "ru": "Поставить сообщение в очередь и отправить, когда закончат тред и все его субагенты."
+ },
+ {
+  "en": "Choose visible answer 1 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 1, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 2 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 2, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 3 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 3, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 4 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 4, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 5 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 5, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 6 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 6, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 7 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 7, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 8 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 8, когда Cloudroom задаёт вопрос."
+ },
+ {
+  "en": "Choose visible answer 9 when Cloudroom asks a question.",
+  "ru": "Выбрать видимый ответ 9, когда Cloudroom задаёт вопрос."
+ }
+]

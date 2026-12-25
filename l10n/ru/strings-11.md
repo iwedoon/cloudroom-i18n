@@ -6,6 +6,32 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Your enabled plugins are running again. | Включённые плагины снова работают. | index (description) | `src/bb-0.50.json` |
+| Your first day with Cloudroom | Твой первый день с Cloudroom |  | `src/cloudroom.json` |
+| Your first scan of each kind is free. | Первый скан каждого вида бесплатный. |  | `src/cloudroom.json` |
+| Your GitHub account details: name, email address, GitHub login, and avatar URL. | Данные твоего аккаунта GitHub: имя, адрес электронной почты, логин GitHub и URL аватара. |  | `src/wave2-11.json` |
+| Your handle, and a record of each machine and server you enroll: its name, its subdomain, and a hash of its credential. We do not store the credential itself. | Твой ник и запись о каждой зарегистрированной машине и сервере: название, поддомен и хеш учётных данных. Сами учётные данные мы не храним. |  | `src/wave2-11.json` |
+| Your hours | Твои часы |  | `src/cloudroom.json` |
+| Your internet is patchy | Интернет работает с перебоями |  | `src/cloudroom.json` |
+| Your invite link could not be made. Please try again. | Не удалось создать ссылку-приглашение. Повтори попытку. |  | `src/cloudroom.json` |
+| Your list is empty. | Твой список пуст. |  | `src/cloudroom.json` |
+| Your message edit is in the composer | Правка сообщения — в поле ввода | thread-detail (text) | `src/bb-0.51.json` |
+| Your message is saved and runs when Cloud is back. Or run it on your computer now, for free. | Сообщение сохранено и запустится, когда облако вернётся. Или запусти на своём компьютере сейчас, бесплатно. |  | `src/cloudroom.json` |
+| Your message is saved. It runs | Сообщение сохранено. Оно выполнится |  | `src/cloudroom.json` |
+| Your message runs | Сообщение выполнится |  | `src/cloudroom.json` |
+| Your message sends again by itself. | Сообщение отправится повторно само. |  | `src/cloudroom.json` |
+| Your message sends by itself when it's done. | Сообщение отправится само, когда все будет готово. |  | `src/cloudroom.json` |
+| Your messages | Твои сообщения | ThreadOutline (label) | `src/batch4.json` |
+| Your model lineup. | Твой набор моделей. |  | `src/cloudroom.json` |
+| Your money | Твои деньги |  | `src/cloudroom.json` |
+| Your own Core | Свой Core |  | `src/cloudroom.json` |
+| Your own names, words, or numbers, one per line. Capital letters don't matter. The list stays on this computer. | Свои имена, слова или числа, по одному в строке. Регистр не важен. Список остаётся на этом компьютере. |  | `src/cloudroom.json` |
+| Your own order in the model picker. | Свой порядок в выборе модели. |  | `src/cloudroom.json` |
+| Your PC | Твой ПК |  | `src/cloudroom.json` |
+| Your phone could not reach Cloudroom. | Телефону не удалось связаться с Cloudroom. |  | `src/cloudroom.json` |
+| Your phone reaches bb over the same routes as your machines. | Телефон подключается к bb по тем же маршрутам, что и машины. | AddMachineDialog (text) | `src/bb-0.51.json` |
+| Your plan limit is at 100%. New requests are billed at API pricing. | Лимит плана израсходован на 100%. Новые запросы оплачиваются по ценам API. |  | `src/cloudroom.json` |
+| Your plugins | Твои плагины |  | `src/cloudroom.json` |
 | Your private GitHub address | Твой приватный адрес GitHub |  | `src/cloudroom.json` |
 | Your provider subscription usage. | Расход подписки твоего провайдера. | plugin provider-usage (text) | `src/wave2-07.json` |
 | Your queued message edit is in the composer | Правка сообщения из очереди — в поле ввода | thread-detail (text) | `src/bb-0.51.json` |

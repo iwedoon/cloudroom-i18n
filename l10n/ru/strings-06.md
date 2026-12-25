@@ -6,6 +6,19 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Multi-machine workflows and bb Connect | Воркфлоу на нескольких машинах и bb Connect | SettingsView (headline) | `src/wave2-06.json` |
+| Multi-volumes zip are not supported | Многотомные zip не поддерживаются |  | `src/cloudroom.json` |
+| Multiple server routes and device sign-in | Несколько маршрутов к серверу и вход устройств | SettingsView (label) | `src/bb-0.52-01.json` |
+| Multiple snippets match. Use an ID. | Подходит несколько сниппетов. Укажи ID. |  | `src/cloudroom.json` |
+| Must be a valid URL. | Должен быть корректный URL. |  | `src/bb-0.50-plugins.json` |
+| Must be above 0% and at most 100%. | Должно быть больше 0% и не больше 100%. | plugin account-pool (text) | `src/bb-0.52-04.json` |
+| Must be an HTTP or HTTPS URL. | Должен быть HTTP- или HTTPS-URL. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
+| Must be at most 1. | Не больше 1. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
+| Must be greater than 0 and at most 1. | Больше 0 и не больше 1. |  | `src/bb-0.50-plugins.json` |
+| Must be greater than 0. | Больше 0. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
+| Must fix | Нужно исправить |  | `core.json` |
+| Muted | Без звука | plugin push-notifications (muted) | `src/bb-0.50-plugins.json` |
+| My own limit | Мой лимит |  | `src/cloudroom.json` |
 | My skills | Мои навыки | plugin skills (label, text) | `src/wave2-01.json` |
 | Name | Имя | plugin docs, plugin environment-modal-sandbox, plugin mcp-gateway +1 (cardRow.label, text, label +1) | `src/wave2-03.json` |
 | Name (e.g. acme) | Название (например, acme) |  | `src/cloudroom.json` |
@@ -658,6 +671,7 @@
 | Open all in Review | Открыть все в проверке |  | `src/cloudroom.json` |
 | Open Amp details | Сведения о плагине Amp |  | `src/wave2-03.json` |
 | Open another bb desktop window. | Открыть ещё одно окно bb. | app-command-metadata (text) | `src/wave2-03.json` |
+| Open another Cloudroom desktop window. | Открыть ещё одно окно Cloudroom. |  | `src/cloudroom-extra.json` |
 | Open anyway | Все равно открыть |  | `src/cloudroom.json` |
 | Open Arc Switcher details | Сведения о плагине Arc Switcher |  | `src/wave2-03.json` |
 | Open as full thread | Открыть как полный тред |  | `src/wave2-10.json` |
@@ -675,6 +689,7 @@
 | Open Chime details | Сведения о плагине Chime |  | `src/wave2-03.json` |
 | Open Cloudroom on login | Открывать Cloudroom при входе в систему |  | `src/cloudroom.json` |
 | Open Cloudroom on your phone | Открой Cloudroom на телефоне |  | `src/cloudroom.json` |
+| Open Cloudroom settings. | Открыть настройки Cloudroom. |  | `src/cloudroom-extra.json` |
 | Open Context Meter details | Сведения о плагине Context Meter |  | `src/wave2-03.json` |
 | Open Cursor’s sign-in page. Credentials will be saved on your cloud VM. | Открой страницу входа Cursor. Учётные данные сохранятся на твоей облачной ВМ. |  | `src/cloudroom.json` |
 | Open data directory | Открыть каталог данных | app-command-metadata (text) | `src/wave5.json` |
@@ -763,6 +778,7 @@
 | Open server settings | Открыть настройки серверов | app-command-metadata (text) | `src/wave2-03.json` |
 | Open settings | Открыть настройки | ToolsView, app-command-metadata, plugin plugin-api-docs (anchor, anchors, text) | `src/wave2-03.json` |
 | Open settings to add or manage bb servers. | Открыть настройки для добавления серверов bb или управления ими. | app-command-metadata (text) | `src/wave2-03.json` |
+| Open settings to add or manage Cloudroom servers. | Открыть настройки, чтобы добавить серверы Cloudroom или управлять ими. |  | `src/cloudroom-extra.json` |
 | Open sign-in again | Открыть вход снова |  | `src/cloudroom.json` |
 | Open sign-in page | Открыть страницу входа |  | `src/cloudroom.json` |
 | Open source | Исходный код | ToolsView, plugin skills (label) | `src/batch1.json` |
@@ -783,8 +799,11 @@
 | Open the bb app and scan this code: | Открой приложение bb и отсканируй этот код: | plugin connect (text) | `src/bb-0.50-plugins.json` |
 | Open the bb app download | Открыть загрузку приложения bb | SettingsView (actionLabel) | `src/bb-0.52-01.json` |
 | Open the bb app in TestFlight | Открыть приложение bb в TestFlight | SettingsView (label) | `src/bb-0.52-01.json` |
+| Open the bottom thread in the Pinned section. | Открыть нижний тред в разделе «Закреплённые». |  | `src/cloudroom-extra.json` |
+| Open the bottom visible sidebar thread in the active project. | Открыть нижний видимый тред активного проекта в боковой панели. |  | `src/cloudroom-extra.json` |
 | Open the dashboard | Открыть панель управления | plugin connect (linkLabel) | `src/bb-0.50-plugins.json` |
 | Open the desktop log viewer for the bb server and host daemon. | Открыть просмотрщик логов сервера bb и демона хоста. |  | `src/wave2-10.json` |
+| Open the desktop log viewer for the Cloudroom server and host daemon. | Открыть просмотр логов сервера Cloudroom и демона хоста. |  | `src/cloudroom-extra.json` |
 | Open the Director | Открыть Director |  | `src/cloudroom.json` |
 | Open the find bar for the active embedded browser page. | Открыть панель поиска на активной странице встроенного браузера. | app-command-metadata (text) | `src/wave2-10.json` |
 | Open the new address | Открыть новый адрес | ServerMoveOverlayController (text) | `src/bb-0.50.json` |
@@ -997,24 +1016,5 @@
 | Paste the code Google shows | Вставь код, который покажет Google |  | `src/cloudroom.json` |
 | Paste the code here | Вставь код сюда | AddMachineDialog (placeholder) | `src/bb-0.50.json` |
 | Paste the contents of a .env file. Existing variables with the same name are replaced; nothing is saved until you save the section. | Вставь содержимое файла .env. Существующие переменные с тем же именем заменяются; ничего не сохраняется, пока ты не сохранишь раздел. | ProjectsSettingsSection (text) | `src/bb-0.50-plugins.json` |
-| Paste the Google code | Вставь код Google |  | `src/cloudroom.json` |
-| Paste the key; bb sends it as Bearer | Вставь ключ; bb отправит его как Bearer | plugin mcp-gateway (text) | `src/bb-0.52-01.json` |
-| Paste the one-time code from this sign-in, not a token or API key. | Вставь одноразовый код этого входа, а не токен или API-ключ. |  | `src/cloudroom.json` |
-| Paste this code on github.com. It connects the account signed in there, so switch accounts there first if needed. | Вставь этот код на github.com. Подключится аккаунт, в котором там выполнен вход, так что при необходимости сначала смени аккаунт. |  | `src/cloudroom.json` |
-| Paste this code on github.com. This box updates by itself. | Вставь этот код на github.com. Этот блок обновится сам. |  | `src/cloudroom.json` |
-| Paste this command | Вставь эту команду |  | `src/cloudroom.json` |
-| Paste where the plugin lives. | Вставь, где лежит плагин. |  | `src/cloudroom.json` |
-| Paste your sign-in code | Вставь код входа |  | `src/cloudroom.json` |
-| path is covered now. | теперь путь покрыт. |  | `src/wave2-12.json` |
-| Path not found | Путь не найден |  | `src/bb-0.50.json` |
-| path:\<directory\> | *same as English* |  | `src/wave2-12.json` |
-| pathSuggestions.suggestions .filter(isFilePathSuggestion) .map(toFileSearchSuggestion), \[pathSuggestions.suggestions\], ); const suggestions = useMemo | *same as English* |  | `src/wave2-12.json` |
-| Patrick Lee | *kept in English on purpose* |  | `src/wave2-03.json` |
-| Pause | Пауза |  | `src/cloudroom.json` |
-| Pause \& wait for | Пауза и ждать |  | `src/cloudroom.json` |
-| Pause automation | Приостановить автоматизацию | plugin automations (label) | `src/bb-0.50-plugins.json` |
-| Pause company logos | Приостановить показ логотипов |  | `src/wave2-10.json` |
-| Pause Goal | Приостановить цель |  | `src/cloudroom.json` |
-| Pause learning | Приостановить обучение |  | `src/cloudroom.json` |
 
 [Index](README.md) · [← Page 5](strings-05.md) · [Page 7 →](strings-07.md)

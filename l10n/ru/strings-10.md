@@ -6,6 +6,32 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Threads actions | Действия с разделом «Треды» |  | `core.json` |
+| Threads an agent starts stay folded under their main thread in the sidebar. | Треды, запущенные агентом, свернуты под его основным тредом в боковой панели. |  | `src/cloudroom.json` |
+| Threads archived | Треды перенесены в архив | index (text) | `src/bb-0.50.json` |
+| threads fetch the composer's data and runtime alongside the page instead of after it, and code only some plugins use no longer delays the composer and sidebar. After a reload, the open panel tab's plugin loads first. | треды получают данные и рантайм поля ввода вместе со страницей, а не после неё, и код, нужный лишь части плагинов, больше не задерживает поле ввода и боковую панель. После перезагрузки плагин открытой вкладки панели грузится первым. |  | `src/wave5.json` |
+| Threads in this section will move back to Threads. | Треды из этого раздела вернутся в «Треды». | plugin thread-list (description) | `src/bb-0.50-plugins.json` |
+| Threads in this section will move back to Unorganized. | Треды из этой секции переместятся обратно в «Без категории». |  | `src/wave2-07.json` |
+| Threads since | Треды с |  | `src/cloudroom.json` |
+| Threads that use its models will say so and wait until someone signs in again. | Треды, которые используют его модели, сообщат об этом и будут ждать, пока кто-нибудь снова не войдёт. | plugin bb-harness (text) | `src/bb-0.52-04.json` |
+| Threads unavailable | Треды недоступны | plugin thread-list (message) | `src/wave2-07.json` |
+| Threads using the most storage | Треды, занимающие больше всего места | plugin storage-retention (title) | `src/bb-0.50-plugins.json` |
+| Threads · Archived | Треды · Архив | index (text) | `src/bb-0.50.json` |
+| Threads — contains a thread open in split | Треды — есть тред, открытый рядом |  | `src/bb-0.52-templates.json` |
+| Throughput | Пропускная способность | ToolsView (text) | `src/batch4.json` |
+| throws. Reproduced. | падает с ошибкой. Воспроизведено. |  | `src/wave2-12.json` |
+| Tick at least one model | Отметь хотя бы одну модель |  | `src/pi-gateways.json` |
+| Tier | Уровень | plugin tasks (text) | `src/bb-0.50-plugins.json` |
+| Tighten bloated skills (AI) | Сокращать раздутые навыки (ИИ) |  | `src/cloudroom.json` |
+| Tightening the type so | Уточняем тип, чтобы |  | `src/wave2-11.json` |
+| Time | Время | QueuedMessagesList, plugin scheduled-send (text) | `src/bb-0.50.json` |
+| Time in Cloudroom | Время в Cloudroom |  | `src/cloudroom.json` |
+| Time range | Период |  | `src/cloudroom.json` |
+| Timed out | Время ожидания истекло | thread-and-compose (text) | `src/bb-0.50.json` |
+| Timeline image preview | Превью изображения в ленте | thread-detail (title) | `src/bb-0.50.json` |
+| Timeline windowing | Оконный режим ленты |  | `src/wave2-07.json` |
+| times in 2 weeks | раз за 2 недели |  | `src/cloudroom.json` |
+| Tint browser tabs to tell instances apart. | Подкрашивай вкладки браузера, чтобы различать окна. | SettingsView, plugin theme-preview (description, text) | `src/wave2-07.json` |
 | Tip: add it to your Home Screen. On iPhone, tap Share, then Add to Home Screen. On Android, open the browser menu and tap Install app. | Совет: добавь на экран «Домой». На iPhone нажми «Поделиться», затем «На экран “Домой”». На Android открой меню браузера и нажми «Установить приложение». |  | `src/cloudroom.json` |
 | Title | Название | plugin github (text, placeholder) | `src/bb-0.50-plugins.json` |
 | Title Bash command rows with Claude's short description of the command instead of the command itself. Approval prompts still show the command. Takes effect from each thread's next message; existing rows keep their titles. | Подписывать строки Bash-команд кратким описанием от Claude вместо самой команды. В запросах подтверждения команда по-прежнему видна. Действует с каждого следующего сообщения треда; у существующих строк названия сохраняются. | plugin provider-claude-code (description) | `src/bb-0.50-plugins.json` |
@@ -984,31 +1010,5 @@
 | Your Director is already better trained than most. | Твой Director уже обучен лучше большинства. |  | `src/cloudroom.json` |
 | Your Director is already better trained than most. Turn on Autonomous now, or keep learning. | Твой Director уже обучен лучше большинства. Включи автономный режим или продолжай обучение. |  | `src/cloudroom.json` |
 | Your disk is almost full | Диск почти заполнен |  | `src/cloudroom.json` |
-| Your enabled plugins are running again. | Включённые плагины снова работают. | index (description) | `src/bb-0.50.json` |
-| Your first day with Cloudroom | Твой первый день с Cloudroom |  | `src/cloudroom.json` |
-| Your first scan of each kind is free. | Первый скан каждого вида бесплатный. |  | `src/cloudroom.json` |
-| Your GitHub account details: name, email address, GitHub login, and avatar URL. | Данные твоего аккаунта GitHub: имя, адрес электронной почты, логин GitHub и URL аватара. |  | `src/wave2-11.json` |
-| Your handle, and a record of each machine and server you enroll: its name, its subdomain, and a hash of its credential. We do not store the credential itself. | Твой ник и запись о каждой зарегистрированной машине и сервере: название, поддомен и хеш учётных данных. Сами учётные данные мы не храним. |  | `src/wave2-11.json` |
-| Your hours | Твои часы |  | `src/cloudroom.json` |
-| Your internet is patchy | Интернет работает с перебоями |  | `src/cloudroom.json` |
-| Your invite link could not be made. Please try again. | Не удалось создать ссылку-приглашение. Повтори попытку. |  | `src/cloudroom.json` |
-| Your list is empty. | Твой список пуст. |  | `src/cloudroom.json` |
-| Your message edit is in the composer | Правка сообщения — в поле ввода | thread-detail (text) | `src/bb-0.51.json` |
-| Your message is saved and runs when Cloud is back. Or run it on your computer now, for free. | Сообщение сохранено и запустится, когда облако вернётся. Или запусти на своём компьютере сейчас, бесплатно. |  | `src/cloudroom.json` |
-| Your message is saved. It runs | Сообщение сохранено. Оно выполнится |  | `src/cloudroom.json` |
-| Your message runs | Сообщение выполнится |  | `src/cloudroom.json` |
-| Your message sends again by itself. | Сообщение отправится повторно само. |  | `src/cloudroom.json` |
-| Your message sends by itself when it's done. | Сообщение отправится само, когда все будет готово. |  | `src/cloudroom.json` |
-| Your messages | Твои сообщения | ThreadOutline (label) | `src/batch4.json` |
-| Your model lineup. | Твой набор моделей. |  | `src/cloudroom.json` |
-| Your money | Твои деньги |  | `src/cloudroom.json` |
-| Your own Core | Свой Core |  | `src/cloudroom.json` |
-| Your own names, words, or numbers, one per line. Capital letters don't matter. The list stays on this computer. | Свои имена, слова или числа, по одному в строке. Регистр не важен. Список остаётся на этом компьютере. |  | `src/cloudroom.json` |
-| Your own order in the model picker. | Свой порядок в выборе модели. |  | `src/cloudroom.json` |
-| Your PC | Твой ПК |  | `src/cloudroom.json` |
-| Your phone could not reach Cloudroom. | Телефону не удалось связаться с Cloudroom. |  | `src/cloudroom.json` |
-| Your phone reaches bb over the same routes as your machines. | Телефон подключается к bb по тем же маршрутам, что и машины. | AddMachineDialog (text) | `src/bb-0.51.json` |
-| Your plan limit is at 100%. New requests are billed at API pricing. | Лимит плана израсходован на 100%. Новые запросы оплачиваются по ценам API. |  | `src/cloudroom.json` |
-| Your plugins | Твои плагины |  | `src/cloudroom.json` |
 
 [Index](README.md) · [← Page 9](strings-09.md) · [Page 11 →](strings-11.md)

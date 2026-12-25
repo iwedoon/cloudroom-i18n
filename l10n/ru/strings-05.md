@@ -6,6 +6,17 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Included in plugin | Входит в состав плагина | plugin skills (text) | `src/wave2-01.json` |
+| Included plugins cannot be uninstalled. | Встроенные плагины нельзя удалить. | ToolsView (text) | `src/bb-0.50.json` |
+| Included with | Входит в состав | plugin skills (prefix) | `src/wave2-01.json` |
+| Included with BB | Входит в BB | ToolsView (text) | `src/bb-0.50.json` |
+| Included with BB; disable this plugin instead. | Входит в состав BB; вместо этого отключи этот плагин. | ToolsView (text) | `src/wave2-05.json` |
+| Included with Cloudroom | Входит в Cloudroom |  | `src/cloudroom-brand.json` |
+| Included with Cloudroom; disable this plugin instead. | Входит в состав Cloudroom; вместо этого отключи этот плагин. |  | `src/cloudroom-brand.json` |
+| Incompatible | Несовместимо | ToolsView (label) | `src/wave2-09.json` |
+| Indigo | Индиго | plugin tasks (label) | `src/bb-0.50-plugins.json` |
+| Info | Информация | index, plugin theme-preview, thread-detail (text, title) | `src/batch1.json` |
+| Infra › CI | Инфраструктура › CI |  | `src/wave2-05.json` |
 | Inherit from Default | Наследовать из Default |  | `src/cloudroom.json` |
 | Inherit skills from Default | Наследовать навыки из Default |  | `src/cloudroom.json` |
 | Inherited from | Унаследовано от | ProjectsSettingsSection (text) | `src/bb-0.50.json` |
@@ -328,8 +339,10 @@
 | Last active | Последняя активность | OnboardingFirstRun (text) | `src/wave6.json` |
 | Last known usage | Последний известный расход |  | `src/cloudroom.json` |
 | Last moved just now | Последний перенос: только что |  | `src/bb-0.52-templates.json` |
+| Last pinned thread | Последний закреплённый тред |  | `src/cloudroom-extra.json` |
 | last seen Yesterday | была в сети вчера |  | `core.json` |
 | Last step | Последний шаг |  | `src/cloudroom.json` |
+| Last thread in project | Последний тред проекта |  | `src/cloudroom-extra.json` |
 | last turn | последний ход |  | `src/cloudroom.json` |
 | Last update failed | Последнее обновление не удалось | SettingsView (reason) | `src/bb-0.50.json` |
 | Last used | Последнее использование | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
@@ -998,18 +1011,5 @@
 | Moving… | Перенос… | plugin storage-retention (text) | `src/bb-0.51.json` |
 | Much smaller live updates: | Значительно меньшие живые обновления: |  | `src/wave5.json` |
 | Multi-machine picker — experimental. | Выбор из нескольких машин — экспериментально. |  | `src/wave6.json` |
-| Multi-machine workflows and bb Connect | Воркфлоу на нескольких машинах и bb Connect | SettingsView (headline) | `src/wave2-06.json` |
-| Multi-volumes zip are not supported | Многотомные zip не поддерживаются |  | `src/cloudroom.json` |
-| Multiple server routes and device sign-in | Несколько маршрутов к серверу и вход устройств | SettingsView (label) | `src/bb-0.52-01.json` |
-| Multiple snippets match. Use an ID. | Подходит несколько сниппетов. Укажи ID. |  | `src/cloudroom.json` |
-| Must be a valid URL. | Должен быть корректный URL. |  | `src/bb-0.50-plugins.json` |
-| Must be above 0% and at most 100%. | Должно быть больше 0% и не больше 100%. | plugin account-pool (text) | `src/bb-0.52-04.json` |
-| Must be an HTTP or HTTPS URL. | Должен быть HTTP- или HTTPS-URL. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
-| Must be at most 1. | Не больше 1. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
-| Must be greater than 0 and at most 1. | Больше 0 и не больше 1. |  | `src/bb-0.50-plugins.json` |
-| Must be greater than 0. | Больше 0. | plugin account-pool (text) | `src/bb-0.50-plugins.json` |
-| Must fix | Нужно исправить |  | `core.json` |
-| Muted | Без звука | plugin push-notifications (muted) | `src/bb-0.50-plugins.json` |
-| My own limit | Мой лимит |  | `src/cloudroom.json` |
 
 [Index](README.md) · [← Page 4](strings-04.md) · [Page 6 →](strings-06.md)

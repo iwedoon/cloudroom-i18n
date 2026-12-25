@@ -50,7 +50,7 @@ generated from the dictionary files named in the column File by
 
 | Strings | Count |
 |---|---|
-| translated | 9767 |
+| translated | 9793 |
 | kept in English on purpose | 106 |
 | same as English | 187 |
 | not used: sentence fragment | 9 |
@@ -70,16 +70,16 @@ In alphabetical order of the English text.
 | Page | From | To |
 |---|---|---|
 | [1](strings-01.md) | % done | Bring signed-in sessions from a browser… |
-| [2](strings-02.md) | Bring signed-in sessions from a browser… | Copy again |
-| [3](strings-03.md) | Copy billing link | Every repo active in the last 30 days |
-| [4](strings-04.md) | Every secret must be a non-empty single-… | Infra › CI |
-| [5](strings-05.md) | Inherit from Default | My own limit |
-| [6](strings-06.md) | My skills | Pause learning |
-| [7](strings-07.md) | Paused | Resume interrupted threads after a resta… |
-| [8](strings-08.md) | Resume Local threads that died when your… | Skills panel options |
-| [9](strings-09.md) | Skills used | Tint browser tabs to tell instances apar… |
-| [10](strings-10.md) | Tip: add it to your Home Screen. On iPho… | Your plugins |
-| [11](strings-11.md) | Your private GitHub address | 🧠 Extended |
+| [2](strings-02.md) | Bring signed-in sessions from a browser… | Copied last response |
+| [3](strings-03.md) | Copied text; image could not be copied | Every hour, every weekday at 9… |
+| [4](strings-04.md) | Every linked thread is archived | Included |
+| [5](strings-05.md) | Included in plugin | Multi-machine picker — experimental. |
+| [6](strings-06.md) | Multi-machine workflows and bb Connect | Paste the contents of a .env file. Exist… |
+| [7](strings-07.md) | Paste the Google code | Restore failed message |
+| [8](strings-08.md) | Restore split | Signs this bb in to your getbb.app accou… |
+| [9](strings-09.md) | Simplify sweep | Threads \& editing |
+| [10](strings-10.md) | Threads actions | Your disk is almost full |
+| [11](strings-11.md) | Your enabled plugins are running again. | 🧠 Extended |
 
 ## Templates
 

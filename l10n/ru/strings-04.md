@@ -6,6 +6,16 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Every linked thread is archived | Все связанные треды в архиве | plugin storage-retention (description) | `src/bb-0.50-plugins.json` |
+| Every machine is offline. Bring one online to browse its folders. | Все машины офлайн. Включи одну из них, чтобы просматривать папки. | ProjectPathDialog (text) | `src/batch3.json` |
+| Every min | Каждую мин. |  | `src/cloudroom.json` |
+| every minute | каждую минуту |  | `src/cloudroom.json` |
+| Every model, most used first. The small line is its use over the range. | Все модели, сначала самые используемые. Мелкая линия — расход за период. |  | `src/cloudroom.json` |
+| Every new cloud thread starts with this setup. | Каждый новый облачный тред запускается с этими настройками. |  | `src/cloudroom.json` |
+| Every project | Все проекты | plugin mcp-gateway (cardRow.value) | `src/bb-0.52-mcp-cards.json` |
+| Every project in its home gets it unless switched off there. | Подключение получает каждый проект, где оно существует, если его там не выключили. | plugin mcp-gateway (cardRow.detail) | `src/bb-0.52-mcp-cards.json` |
+| Every project, now and later. | Все проекты, нынешние и будущие. | plugin mcp-gateway (cardRow.detail) | `src/bb-0.52-mcp-cards.json` |
+| Every repo active in the last 30 days | Все репозитории с активностью за последние 30 дней |  | `src/cloudroom.json` |
 | Every secret must be a non-empty single-line value no larger than 16 KiB. | Каждый секрет должен быть непустым однострочным значением не больше 16 КиБ. | plugin secrets (text) | `src/bb-0.50-plugins.json` |
 | Every skill, most used first. Each ridge is one skill's daily runs. Scroll down for the least used. | Все навыки, сначала самые используемые. Каждый гребень — запуски навыка по дням. Реже используемые ниже. |  | `src/cloudroom.json` |
 | Every task matching the filters, unpaged, for views that show a whole project or filter. | Все задачи под фильтры, без постраничной разбивки, для представлений с целым проектом или фильтром. | plugin tasks (experimental\_description) | `src/bb-0.50-plugins.json` |
@@ -739,6 +749,7 @@
 | Go back in this window's history. | Назад по истории этого окна. | app-command-metadata (text) | `src/wave5.json` |
 | Go forward | Вперёд | BrowserTabDeck, app-command-metadata, index (label, text) | `core.json` |
 | Go forward in this window's history. | Вперёд по истории этого окна. | app-command-metadata (text) | `src/wave5.json` |
+| Go forward to the screen you just left. | Перейти вперёд, на экран, с которого ты вернулся. |  | `src/cloudroom-extra.json` |
 | Go to next page | Перейти на следующую страницу |  | `src/batch1.json` |
 | Go to parent folder | Перейти в родительскую папку | RemotePathBrowser (aria-label) | `src/batch1.json` |
 | Go to path | Перейти по пути | RemotePathBrowser (aria-label) | `src/batch1.json` |
@@ -1003,16 +1014,5 @@
 | Include your referral link when you share Wrapped on X. | Добавляй реферальную ссылку, когда делишься Wrapped в X. |  | `src/cloudroom.json` |
 | Include \~/.hermes, \~/.claude, \~/.codex, \~/.cursor, and \~/.pi global skills. | Включать глобальные навыки из \~/.hermes, \~/.claude, \~/.codex, \~/.cursor и \~/.pi. |  | `src/cloudroom.json` |
 | Included | В комплекте | plugin skills (label) | `src/batch1.json` |
-| Included in plugin | Входит в состав плагина | plugin skills (text) | `src/wave2-01.json` |
-| Included plugins cannot be uninstalled. | Встроенные плагины нельзя удалить. | ToolsView (text) | `src/bb-0.50.json` |
-| Included with | Входит в состав | plugin skills (prefix) | `src/wave2-01.json` |
-| Included with BB | Входит в BB | ToolsView (text) | `src/bb-0.50.json` |
-| Included with BB; disable this plugin instead. | Входит в состав BB; вместо этого отключи этот плагин. | ToolsView (text) | `src/wave2-05.json` |
-| Included with Cloudroom | Входит в Cloudroom |  | `src/cloudroom-brand.json` |
-| Included with Cloudroom; disable this plugin instead. | Входит в состав Cloudroom; вместо этого отключи этот плагин. |  | `src/cloudroom-brand.json` |
-| Incompatible | Несовместимо | ToolsView (label) | `src/wave2-09.json` |
-| Indigo | Индиго | plugin tasks (label) | `src/bb-0.50-plugins.json` |
-| Info | Информация | index, plugin theme-preview, thread-detail (text, title) | `src/batch1.json` |
-| Infra › CI | Инфраструктура › CI |  | `src/wave2-05.json` |
 
 [Index](README.md) · [← Page 3](strings-03.md) · [Page 5 →](strings-05.md)

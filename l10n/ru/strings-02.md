@@ -185,6 +185,7 @@
 | Check address | Проверить адрес | MachineRenameDialog (text) | `src/bb-0.50.json` |
 | Check again | Проверить снова | MachineRenameDialog, plugin tailscale (aria-label, text) | `src/bb-0.50.json` |
 | Check cloud agents' local commands and scripts for risky patterns using AI, after removing common secrets. Flagged commands are saved for security review. Takes effect on the next command. | Проверять локальные команды и скрипты облачных агентов на опасные шаблоны с помощью ИИ, предварительно убрав частые секреты. Отмеченные команды сохраняются для проверки безопасности. Действует со следующей команды. |  | `src/cloudroom.json` |
+| Check for Cloudroom updates now. | Проверить обновления Cloudroom сейчас. |  | `src/cloudroom-extra.json` |
 | Check for desktop releases | Проверить релизы приложения для ПК | SettingsView (actionLabel) | `src/bb-0.50.json` |
 | Check for updates | Проверить обновления |  | `src/wave2-02.json` |
 | Check microphone access | Проверить доступ к микрофону | SettingsView (text) | `src/wave5.json` |
@@ -357,14 +358,23 @@
 | Choose Uncensored model | Выбрать модель Uncensored |  | `src/cloudroom.json` |
 | Choose visible answer # when Cloudroom asks a question. | Выбор видимого ответа №, когда Cloudroom задает вопрос. |  | `src/cloudroom.json` |
 | Choose visible answer 1 when bb asks a question. | Выбрать видимый вариант ответа 1, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 1 when Cloudroom asks a question. | Выбрать видимый ответ 1, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 2 when bb asks a question. | Выбрать видимый вариант ответа 2, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 2 when Cloudroom asks a question. | Выбрать видимый ответ 2, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 3 when bb asks a question. | Выбрать видимый вариант ответа 3, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 3 when Cloudroom asks a question. | Выбрать видимый ответ 3, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 4 when bb asks a question. | Выбрать видимый вариант ответа 4, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 4 when Cloudroom asks a question. | Выбрать видимый ответ 4, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 5 when bb asks a question. | Выбрать видимый вариант ответа 5, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 5 when Cloudroom asks a question. | Выбрать видимый ответ 5, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 6 when bb asks a question. | Выбрать видимый вариант ответа 6, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 6 when Cloudroom asks a question. | Выбрать видимый ответ 6, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 7 when bb asks a question. | Выбрать видимый вариант ответа 7, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 7 when Cloudroom asks a question. | Выбрать видимый ответ 7, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 8 when bb asks a question. | Выбрать видимый вариант ответа 8, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 8 when Cloudroom asks a question. | Выбрать видимый ответ 8, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose visible answer 9 when bb asks a question. | Выбрать видимый вариант ответа 9, когда bb задает вопрос. |  | `src/wave3.json` |
+| Choose visible answer 9 when Cloudroom asks a question. | Выбрать видимый ответ 9, когда Cloudroom задаёт вопрос. |  | `src/cloudroom-extra.json` |
 | Choose when this message should send. | Выбери, когда отправить это сообщение. | QueuedMessagesList, plugin scheduled-send (text) | `src/wave5.json` |
 | Choose when this thread should start. It will use the model and environment selected in the composer. | Выбери, когда этот тред должен начаться. Он будет использовать модель и окружение, выбранные в поле ввода. | plugin scheduled-send (text) | `src/bb-0.50-plugins.json` |
 | Choose when typing a snippet keyword in chat expands it. | Выбери, когда ключевое слово сниппета, набранное в чате, разворачивается. |  | `src/cloudroom.json` |
@@ -1001,15 +1011,5 @@
 | Copied image is empty | Скопированное изображение пустое | index (text) | `src/bb-0.50.json` |
 | Copied image unavailable | Скопированное изображение недоступно | index (text) | `src/bb-0.50.json` |
 | Copied last response | Последний ответ скопирован |  | `src/cloudroom.json` |
-| Copied text; image could not be copied | Текст скопирован; изображение скопировать не удалось | index, thread-detail (text) | `src/bb-0.50-plugins.json` |
-| Copied to clipboard | Скопировано в буфер обмена | FilePreview (successMessage) | `src/wave2-08.json` |
-| Copied with a warning | Скопировано с предупреждением |  | `src/cloudroom.json` |
-| Copied. It has an open code block, so paste it where you want it. | Скопировано. Там есть незакрытый блок кода, поэтому вставь, куда нужно. |  | `src/cloudroom.json` |
-| Copies differ | Копии различаются |  | `src/cloudroom.json` |
-| Copy | Копировать | AddMachineDialog, NotificationCenterPanel, SettingsView +6 (actionIcon, text, label) | `core.json` |
-| Copy \& open GitHub | Скопировать и открыть GitHub |  | `src/cloudroom.json` |
-| Copy absolute path | Копировать абсолютный путь | plugin monaco-editor (label) | `src/bb-0.50-plugins.json` |
-| Copy address | Копировать адрес | plugin tailscale (label) | `src/bb-0.51.json` |
-| Copy again | Скопировать снова |  | `src/cloudroom.json` |
 
 [Index](README.md) · [← Page 1](strings-01.md) · [Page 3 →](strings-03.md)

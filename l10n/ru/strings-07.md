@@ -6,6 +6,25 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Paste the Google code | Вставь код Google |  | `src/cloudroom.json` |
+| Paste the key; bb sends it as Bearer | Вставь ключ; bb отправит его как Bearer | plugin mcp-gateway (text) | `src/bb-0.52-01.json` |
+| Paste the one-time code from this sign-in, not a token or API key. | Вставь одноразовый код этого входа, а не токен или API-ключ. |  | `src/cloudroom.json` |
+| Paste this code on github.com. It connects the account signed in there, so switch accounts there first if needed. | Вставь этот код на github.com. Подключится аккаунт, в котором там выполнен вход, так что при необходимости сначала смени аккаунт. |  | `src/cloudroom.json` |
+| Paste this code on github.com. This box updates by itself. | Вставь этот код на github.com. Этот блок обновится сам. |  | `src/cloudroom.json` |
+| Paste this command | Вставь эту команду |  | `src/cloudroom.json` |
+| Paste where the plugin lives. | Вставь, где лежит плагин. |  | `src/cloudroom.json` |
+| Paste your sign-in code | Вставь код входа |  | `src/cloudroom.json` |
+| path is covered now. | теперь путь покрыт. |  | `src/wave2-12.json` |
+| Path not found | Путь не найден |  | `src/bb-0.50.json` |
+| path:\<directory\> | *same as English* |  | `src/wave2-12.json` |
+| pathSuggestions.suggestions .filter(isFilePathSuggestion) .map(toFileSearchSuggestion), \[pathSuggestions.suggestions\], ); const suggestions = useMemo | *same as English* |  | `src/wave2-12.json` |
+| Patrick Lee | *kept in English on purpose* |  | `src/wave2-03.json` |
+| Pause | Пауза |  | `src/cloudroom.json` |
+| Pause \& wait for | Пауза и ждать |  | `src/cloudroom.json` |
+| Pause automation | Приостановить автоматизацию | plugin automations (label) | `src/bb-0.50-plugins.json` |
+| Pause company logos | Приостановить показ логотипов |  | `src/wave2-10.json` |
+| Pause Goal | Приостановить цель |  | `src/cloudroom.json` |
+| Pause learning | Приостановить обучение |  | `src/cloudroom.json` |
 | Paused | Приостановлено | plugin-frontend, plugin automations, plugin bb-harness +9 (description, label, text) | `src/bb-0.50.json` |
 | paused | пауза |  | `src/cloudroom.json` |
 | Paused: out of credits | На паузе: кредиты кончились |  | `src/cloudroom.json` |
@@ -509,6 +528,8 @@
 | Queue for after the stop | В очередь после остановки | thread-detail (text) | `src/wave5.json` |
 | Queue for after the stop (Enter) | В очередь после остановки (Enter) | thread-detail (text) | `src/wave5.json` |
 | Queue for when the host is back | В очередь до возвращения хоста | thread-detail (text) | `src/bb-0.50.json` |
+| Queue the message and send it after the thread and all of its subagents finish. | Поставить сообщение в очередь и отправить, когда закончат тред и все его субагенты. |  | `src/cloudroom-extra.json` |
+| Queue until subagents finish | В очередь до завершения субагентов |  | `src/cloudroom-extra.json` |
 | Queued | В очереди | ToolsView, plugin github-pr-status, plugin workflows (label, queued, text) | `src/batch4.json` |
 | Queued message | Сообщение в очереди | thread-detail (text) | `src/bb-0.50.json` |
 | Queued message failed to send | Не удалось отправить сообщение из очереди | plugin-frontend (queued-failed) | `src/bb-0.50.json` |
@@ -986,26 +1007,5 @@
 | Restore | Восстановить | plugin storage-retention (text) | `src/bb-0.51.json` |
 | Restore environment | Восстановить окружение | thread-detail (label) | `src/bb-0.52-01.json` |
 | Restore failed message | Восстановить неотправленное |  | `src/cloudroom.json` |
-| Restore split | Восстановить разделение | workspace-route (text) | `src/bb-0.50.json` |
-| Restore the folder, then reload. | Восстанови папку и перезагрузи. | ToolsView (text) | `src/bb-0.50.json` |
-| Restore workspace | Восстановить рабочее пространство |  | `src/bb-0.50.json` |
-| Restored | Восстановлен |  | `src/cloudroom.json` |
-| Restoring Personal folder… | Восстановление личной папки… |  | `src/bb-0.52-setup.json` |
-| Restoring Project checkout… | Восстановление рабочей копии проекта… |  | `src/bb-0.52-setup.json` |
-| Restoring the sandbox… | Восстановление песочницы… | plugin environment-modal-sandbox (report.step) | `src/bb-0.52-03.json` |
-| Restoring Worktree… | Восстановление рабочего дерева… |  | `src/bb-0.52-setup.json` |
-| Restoring... | Восстановление... | thread-detail (pendingLabel) | `src/bb-0.50.json` |
-| Restoring… | Восстановление… | thread-unarchive-button (text) | `src/bb-0.50.json` |
-| Result | Результат | plugin workflows (text) | `src/bb-0.50-plugins.json` |
-| Results | Результаты |  | `src/cloudroom.json` |
-| Results from | Результаты из |  | `src/cloudroom.json` |
-| Results pagination | Постраничная навигация по результатам | plugin automations (aria-label) | `src/wave2-10.json` |
-| Resume | Возобновить | MachineRenameDialog, plugin git, thread-detail (text, label) | `src/bb-0.50.json` |
-| Resume after bb restarted | Продолжить после перезапуска bb |  | `src/bb-0.52-templates.json` |
-| Resume all | Возобновить все |  | `src/cloudroom.json` |
-| Resume automation | Возобновить автоматизацию | plugin automations (label) | `src/bb-0.50-plugins.json` |
-| Resume company logos | Продолжить показ логотипов |  | `src/wave2-10.json` |
-| Resume Goal | Возобновить цель |  | `src/cloudroom.json` |
-| Resume interrupted threads after a restart | Возобновлять прерванные треды после перезапуска | SettingsView (aria-label, label) | `src/bb-0.50.json` |
 
 [Index](README.md) · [← Page 6](strings-06.md) · [Page 8 →](strings-08.md)

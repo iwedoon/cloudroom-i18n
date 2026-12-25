@@ -6,6 +6,16 @@
 
 | English | Translation | Where in bb | File |
 |---|---|---|---|
+| Copied text; image could not be copied | Текст скопирован; изображение скопировать не удалось | index, thread-detail (text) | `src/bb-0.50-plugins.json` |
+| Copied to clipboard | Скопировано в буфер обмена | FilePreview (successMessage) | `src/wave2-08.json` |
+| Copied with a warning | Скопировано с предупреждением |  | `src/cloudroom.json` |
+| Copied. It has an open code block, so paste it where you want it. | Скопировано. Там есть незакрытый блок кода, поэтому вставь, куда нужно. |  | `src/cloudroom.json` |
+| Copies differ | Копии различаются |  | `src/cloudroom.json` |
+| Copy | Копировать | AddMachineDialog, NotificationCenterPanel, SettingsView +6 (actionIcon, text, label) | `core.json` |
+| Copy \& open GitHub | Скопировать и открыть GitHub |  | `src/cloudroom.json` |
+| Copy absolute path | Копировать абсолютный путь | plugin monaco-editor (label) | `src/bb-0.50-plugins.json` |
+| Copy address | Копировать адрес | plugin tailscale (label) | `src/bb-0.51.json` |
+| Copy again | Скопировать снова |  | `src/cloudroom.json` |
 | Copy billing link | Копировать ссылку на оплату |  | `src/cloudroom.json` |
 | Copy branch name | Копировать имя ветки | plugin git, plugin theme-preview, thread-detail (text, copyLabel) | `core.json` |
 | Copy checkout value | Копировать значение переключения | plugin git (label) | `src/wave2-08.json` |
@@ -1002,15 +1012,5 @@
 | Every hour | Каждый час |  | `src/cloudroom.json` |
 | every hour | каждый час |  | `src/cloudroom.json` |
 | Every hour, every weekday at 9… | Каждый час, по будням в 9… |  | `src/cloudroom.json` |
-| Every linked thread is archived | Все связанные треды в архиве | plugin storage-retention (description) | `src/bb-0.50-plugins.json` |
-| Every machine is offline. Bring one online to browse its folders. | Все машины офлайн. Включи одну из них, чтобы просматривать папки. | ProjectPathDialog (text) | `src/batch3.json` |
-| Every min | Каждую мин. |  | `src/cloudroom.json` |
-| every minute | каждую минуту |  | `src/cloudroom.json` |
-| Every model, most used first. The small line is its use over the range. | Все модели, сначала самые используемые. Мелкая линия — расход за период. |  | `src/cloudroom.json` |
-| Every new cloud thread starts with this setup. | Каждый новый облачный тред запускается с этими настройками. |  | `src/cloudroom.json` |
-| Every project | Все проекты | plugin mcp-gateway (cardRow.value) | `src/bb-0.52-mcp-cards.json` |
-| Every project in its home gets it unless switched off there. | Подключение получает каждый проект, где оно существует, если его там не выключили. | plugin mcp-gateway (cardRow.detail) | `src/bb-0.52-mcp-cards.json` |
-| Every project, now and later. | Все проекты, нынешние и будущие. | plugin mcp-gateway (cardRow.detail) | `src/bb-0.52-mcp-cards.json` |
-| Every repo active in the last 30 days | Все репозитории с активностью за последние 30 дней |  | `src/cloudroom.json` |
 
 [Index](README.md) · [← Page 2](strings-02.md) · [Page 4 →](strings-04.md)
