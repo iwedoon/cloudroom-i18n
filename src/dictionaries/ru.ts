@@ -11044,6 +11044,10 @@ export const patterns: readonly PatternEntry[] = [
   { en: "Too big, {n}MB max", text: "Слишком большой, макс. {n} МБ" },
   { en: "{n} messages", text: "Сообщений: {n}" },
   { en: "Busy: {name}", text: "Занят: {name}" },
+  { en: "Installed the Cloudroom CLI skills on {name}", text: "Навыки Cloudroom CLI установлены на {name}" },
+  { en: "{name}. The last catalog Cloudroom validated is still in use.", text: "{name}. Используется последний каталог, проверенный Cloudroom." },
+  { en: "Cloudroom request timed out after {name}.", text: "Запрос Cloudroom не уложился во время: {name}." },
+  { en: "Install {name} so Cloudroom can start {name2} sessions.", text: "Установи {name}, чтобы Cloudroom мог запускать сессии {name2}." },
 ];
 
 export const nameHints: readonly NameHintEntry[] = [

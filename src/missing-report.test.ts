@@ -13,7 +13,7 @@ import {
 import { PLUGIN_VERSION, REPOSITORY_URL } from "./plugin-info.js";
 import packageJson from "../package.json";
 
-const REPO = "https://github.com/arzner/bb-plugin-i18n";
+const REPO = "https://github.com/iwedoon/cloudroom-i18n";
 
 function decode(url: string): { title: string; body: string } {
   const parsed = new URL(url);

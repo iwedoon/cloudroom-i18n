@@ -1,3 +1,5 @@
+> **Русский для Cloudroom:** установка и доперевод описаны в [CLOUDROOM.md](CLOUDROOM.md). Ниже README оригинала.
+
 # Interface Language
 
 Use the [bb](https://getbb.app) interface in your language: offline, curated

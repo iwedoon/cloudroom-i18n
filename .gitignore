@@ -4,3 +4,4 @@ coverage-report*.json
 livecheck-report/
 livecheck-report-docker/
 livecheck-report-smoke/
+work-cloudroom/

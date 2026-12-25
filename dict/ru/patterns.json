@@ -1605,5 +1605,9 @@
   {"en":"Too big, {n}GB max","ru":"Слишком большой, макс. {n} ГБ"},
   {"en":"Too big, {n}MB max","ru":"Слишком большой, макс. {n} МБ"},
   {"en":"{n} messages","ru":"Сообщений: {n}"},
-  {"en":"Busy: {name}","ru":"Занят: {name}"}
+  {"en":"Busy: {name}","ru":"Занят: {name}"},
+  {"en":"Installed the Cloudroom CLI skills on {name}","ru":"Навыки Cloudroom CLI установлены на {name}"},
+  {"en":"{name}. The last catalog Cloudroom validated is still in use.","ru":"{name}. Используется последний каталог, проверенный Cloudroom."},
+  {"en":"Cloudroom request timed out after {name}.","ru":"Запрос Cloudroom не уложился во время: {name}."},
+  {"en":"Install {name} so Cloudroom can start {name2} sessions.","ru":"Установи {name}, чтобы Cloudroom мог запускать сессии {name2}."}
 ]

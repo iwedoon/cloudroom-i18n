@@ -55,7 +55,7 @@ generated from the dictionary files named in the column File by
 | same as English | 187 |
 | not used: sentence fragment | 9 |
 | no translation of its own, but shown through a related entry or a template | 0 |
-| templates | 1232 |
+| templates | 1236 |
 | hints with the name their place shows | 361 |
 | texts and hints of the sidebar's usage panel | 11 |
 | short times of the GitHub plugin's list | 3 |
@@ -1329,6 +1329,10 @@ examples of the numbers it is used for.
 | Too big, `{n}`MB max | Слишком большой, макс. `{n}` МБ |
 | `{n}` messages | Сообщений: `{n}` |
 | Busy: `{name}` | Занят: `{name}` |
+| Installed the Cloudroom CLI skills on `{name}` | Навыки Cloudroom CLI установлены на `{name}` |
+| `{name}`. The last catalog Cloudroom validated is still in use. | `{name}`. Используется последний каталог, проверенный Cloudroom. |
+| Cloudroom request timed out after `{name}`. | Запрос Cloudroom не уложился во время: `{name}`. |
+| Install `{name}` so Cloudroom can start `{name2}` sessions. | Установи `{name}`, чтобы Cloudroom мог запускать сессии `{name2}`. |
 
 ## Hints with the name their place shows
 
