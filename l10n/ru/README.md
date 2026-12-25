@@ -50,12 +50,12 @@ generated from the dictionary files named in the column File by
 
 | Strings | Count |
 |---|---|
-| translated | 6622 |
+| translated | 9767 |
 | kept in English on purpose | 106 |
 | same as English | 187 |
 | not used: sentence fragment | 9 |
 | no translation of its own, but shown through a related entry or a template | 0 |
-| templates | 862 |
+| templates | 1232 |
 | hints with the name their place shows | 361 |
 | texts and hints of the sidebar's usage panel | 11 |
 | short times of the GitHub plugin's list | 3 |
@@ -69,13 +69,17 @@ In alphabetical order of the English text.
 
 | Page | From | To |
 |---|---|---|
-| [1](strings-01.md) | % left | Clear shortcut for Focus location |
-| [2](strings-02.md) | Clear shortcut for Focus next chat pane | Every thread in that project can use it. |
-| [3](strings-03.md) | Every thread in the project is affected. | Load microphones |
-| [4](strings-04.md) | Load more | Other options |
-| [5](strings-05.md) | Other requirements | Running tool: |
-| [6](strings-06.md) | Running tool: run\_command | The thread's name, renamed in place. |
-| [7](strings-07.md) | The timeline stays at the bottom: | 🧠 Extended |
+| [1](strings-01.md) | % done | Bring signed-in sessions from a browser… |
+| [2](strings-02.md) | Bring signed-in sessions from a browser… | Copy again |
+| [3](strings-03.md) | Copy billing link | Every repo active in the last 30 days |
+| [4](strings-04.md) | Every secret must be a non-empty single-… | Infra › CI |
+| [5](strings-05.md) | Inherit from Default | My own limit |
+| [6](strings-06.md) | My skills | Pause learning |
+| [7](strings-07.md) | Paused | Resume interrupted threads after a resta… |
+| [8](strings-08.md) | Resume Local threads that died when your… | Skills panel options |
+| [9](strings-09.md) | Skills used | Tint browser tabs to tell instances apar… |
+| [10](strings-10.md) | Tip: add it to your Home Screen. On iPho… | Your plugins |
+| [11](strings-11.md) | Your private GitHub address | 🧠 Extended |
 
 ## Templates
 
@@ -955,6 +959,376 @@ examples of the numbers it is used for.
 | `{name}`: The address has "`{name2}`" in it, which looks like a credential. It would be stored and shown as part of the address; a key belongs in a header that you enter. | `{name}`: В адресе есть «`{name2}`» — это похоже на учётные данные. Это значение сохранится и будет видно как часть адреса; ключу место в заголовке, который ты введёшь. |
 | `{n}` keys, which you enter next | **1, 21, 31:** `{n}` ключ — введёшь их следующим шагом<br>**2, 3, 4:** `{n}` ключа — введёшь их следующим шагом<br>**0, 5, 6, 0.5:** `{n}` ключей — введёшь их следующим шагом |
 | `{n}` new keys, which you enter next | **1, 21, 31:** `{n}` новый ключ — введёшь их следующим шагом<br>**2, 3, 4:** `{n}` новых ключа — введёшь их следующим шагом<br>**0, 5, 6, 0.5:** `{n}` новых ключей — введёшь их следующим шагом |
+| Clones up to `{n}` repos to the cloud. | **1, 21, 31:** Клонирует в облако до `{n}` репозитория.<br>**2, 3, 4:** Клонирует в облако до `{n}` репозиториев.<br>**0, 5, 6, 0.5:** Клонирует в облако до `{n}` репозиториев. |
+| Hides this for `{name}`. It goes away for good once you finish all 5 steps or start `{n}` threads. | **1, 21, 31:** Скроет на `{name}`. Пропадёт навсегда, когда пройдёшь все 5 шагов или запустишь `{n}` тред.<br>**2, 3, 4:** Скроет на `{name}`. Пропадёт навсегда, когда пройдёшь все 5 шагов или запустишь `{n}` треда.<br>**0, 5, 6, 0.5:** Скроет на `{name}`. Пропадёт навсегда, когда пройдёшь все 5 шагов или запустишь `{n}` тредов. |
+| Cloudroom's firewall paused this sandbox after repeated blocked network attempts (`{name}`). Your account isn't banned or limited — move this thread to Local and keep going. | Файрвол Cloudroom приостановил песочницу после повторных заблокированных сетевых попыток (`{name}`). Аккаунт не заблокирован и не ограничен — перенеси тред на локальную машину и продолжай. |
+| Enable `{n}` loop<br>Enable `{n}` loops | **1, 21, 31:** Включить `{n}` цикл<br>**2, 3, 4:** Включить `{n}` цикла<br>**0, 5, 6, 0.5:** Включить `{n}` циклов |
+| Fake skill found: `{name}` | Найден поддельный навык: `{name}` |
+| Fake skill: `{name}`. | Поддельный навык: `{name}`. |
+| Uncensored warning · `{name}` | Предупреждение Uncensored · `{name}` |
+| `{name}` could not be turned on. Check Loops → Overview. | Не удалось включить `{name}`. Проверь «Циклы → Обзор». |
+| `{name}` could not be turned on. Try again. | Не удалось включить `{name}`. Повтори попытку. |
+| `{n}` loops | **1, 21, 31:** `{n}` цикл<br>**2, 3, 4:** `{n}` цикла<br>**0, 5, 6, 0.5:** `{n}` циклов |
+| `{n}`× a day | `{n}`× в день |
+| `{name}` (`{name2}`) stopped working, so Cloudroom's own navigation is back. | `{name}` (`{name2}`) перестал работать, поэтому вернулась навигация Cloudroom. |
+| Connect Claude · `{name}` | Подключить Claude · `{name}` |
+| `Add ${n} of credits` | `Добавить кредиты на ${n}` |
+| Add credits to continue this task.`{name}` | Добавь кредиты, чтобы продолжить задачу.`{name}` |
+| Copying `{name}` logins | Копируем входы `{name}` |
+| Found Codex on `{name}`. Login copying stays off until you allow it. | Найден Codex на `{name}`. Копирование входа выключено, пока ты не разрешишь. |
+| Found GitHub CLI`{name}` on `{name2}`. Nothing is uploaded until you allow it. | Найден GitHub CLI`{name}` на `{name2}`. Ничего не загрузится, пока ты не разрешишь. |
+| Found Hermes on `{name}`. Login copying stays off until you allow it. | Найден Hermes на `{name}`. Копирование входа выключено, пока ты не разрешишь. |
+| Found Hermes's login on `{name}`. Copying it to Cloud and resending your message. | Найден вход Hermes на `{name}`. Копируем его в облако и отправляем сообщение снова. |
+| Free's 10 Cloud threads are used up until `{name}` | 10 облачных тредов плана Free израсходованы до `{name}` |
+| Hermes isn't signed in`{name}` | В Hermes не выполнен вход`{name}` |
+| Login copying is off on `{name}`. Allow it to connect `{name2}` and retry. | Копирование входа выключено на `{name}`. Разреши, чтобы подключить `{name2}` и повторить. |
+| Paste a provider API key: the most reliable way in Cloud. Or sign in with Nous Portal on `{name}`. | Вставь API-ключ провайдера: в облаке это самый надёжный способ. Или войди через Nous Portal на `{name}`. |
+| That is a key for `{name}`. This model needs one for `{name2}`. | Это ключ для `{name}`. Этой модели нужен ключ для `{name2}`. |
+| The request for more usage failed (HTTP `{n}`). | Запрос на увеличение лимита не удался (HTTP `{n}`). |
+| Waiting for `{name}` sign-in | Ожидание входа в `{name}` |
+| You're out of Cloud Credits until `{name}` | Cloud Credits закончились до `{name}` |
+| `{name}` needs a working API key | `{name}`: нужен рабочий API-ключ |
+| `{name}` picks up the task | `{name}` берётся за задачу |
+| Cloud queue: number `{n}` | Очередь в облако: номер `{n}` |
+| Cloud starts again on `{name}`. | Облако снова заработает `{name}`. |
+| Your credits refill on `{name}`. | Кредиты пополнятся `{name}`. |
+| Sync: `{name}` | Синхронизация: `{name}` |
+| `{n}` conflicting files need review. | **1, 21, 31:** `{n}` конфликтующий файл требует проверки.<br>**2, 3, 4:** `{n}` конфликтующих файла требуют проверки.<br>**0, 5, 6, 0.5:** `{n}` конфликтующих файлов требуют проверки. |
+| Installing Codex `{n}`% | Установка Codex `{n}`% |
+| A project with `{n}` open threads. | **1, 21, 31:** Проект с `{n}` открытым тредом.<br>**2, 3, 4:** Проект с `{n}` открытыми тредами.<br>**0, 5, 6, 0.5:** Проект с `{n}` открытыми тредами. |
+| Matching message: `{name}` | Найденное сообщение: `{name}` |
+| Project · `{n}` threads | **1, 21, 31:** Проект · `{n}` тред<br>**2, 3, 4:** Проект · `{n}` треда<br>**0, 5, 6, 0.5:** Проект · `{n}` тредов |
+| Cloudroom `{name}` is available | Доступен Cloudroom `{name}` |
+| , `{n}` skipped. First reason: `{name}` | , пропущено: `{n}`. Первая причина: `{name}` |
+| Importing `{n}` of `{n2}`… | Импорт `{n}` из `{n2}`… |
+| `{n}` chat<br>`{n}` chats | **1, 21, 31:** `{n}` чат<br>**2, 3, 4:** `{n}` чата<br>**0, 5, 6, 0.5:** `{n}` чатов |
+| `{n}` skipped. First reason: `{name}` | Пропущено: `{n}`. Первая причина: `{name}` |
+| This revokes `{name}`'s access to this server. `{name2}` | Это отзовёт доступ машины `{name}` к этому серверу. `{name2}` |
+| Update all (`{n}`) | Обновить все (`{n}`) |
+| Install `{name}` first, then sign in. | Сначала установи `{name}`, потом войди. |
+| Reasoning effort: `{name}` | Уровень рассуждения: `{name}` |
+| Switching to `{name}`: `{name2}`… | Переключение на `{name}`: `{name2}`… |
+| `{n}`k tokens | `{n}`k токенов |
+| It dropped `{n}` times in 15 min. In Cloud this agent keeps working through it. | Обрывов за 15 мин: `{n}`. В облаке агент продолжит работать, несмотря на это. |
+| Local · `{name}` | Локально · `{name}` |
+| Your VPS is busy (`{name}`), so this thread starts in Cloud. | Твой VPS занят (`{name}`), поэтому тред начнётся в облаке. |
+| `{n}` folders | **1, 21, 31:** `{n}` папка<br>**2, 3, 4:** `{n}` папки<br>**0, 5, 6, 0.5:** `{n}` папок |
+| `{name}` isn't available in Cloud. Available: `{name2}`. | `{name}` недоступен в облаке. Доступно: `{name2}`. |
+| `{n}` match<br>`{n}` matches | **1, 21, 31:** `{n}` совпадение<br>**2, 3, 4:** `{n}` совпадения<br>**0, 5, 6, 0.5:** `{n}` совпадений |
+| `{name}` · Worktree | `{name}` · Рабочее дерево |
+| `{n}`% battery left | Осталось `{n}`% заряда |
+| Found `{name}` on `{name2}`. Nothing is shared until you click below. | Найдено: `{name}` на `{name2}`. Ничего не передаётся, пока ты не нажмёшь ниже. |
+| Imported `{n}` BB thread<br>Imported `{n}` BB threads | **1, 21, 31:** Импортирован `{n}` тред BB<br>**2, 3, 4:** Импортировано `{n}` треда BB<br>**0, 5, 6, 0.5:** Импортировано `{n}` тредов BB |
+| Installing `{n}`% | Установка `{n}`% |
+| Not found on `{name}`. You'll copy a code, then paste it on github.com. | Не найдено на `{name}`. Скопируй код и вставь его на github.com. |
+| `{name}` (`{name2}`) stopped working, so Cloudroom's own thread list is back. | `{name}` (`{name2}`) перестал работать, поэтому вернулся список тредов Cloudroom. |
+| Point at the project folder on `{name}` | Укажи папку проекта на `{name}` |
+| Could not load models for `{name}`. Authentication is required. | Не удалось загрузить модели `{name}`. Нужна аутентификация. |
+| Could not load models for `{name}`. Please make sure the `{name2}` CLI is installed. | Не удалось загрузить модели `{name}`. Убедись, что CLI `{name2}` установлен. |
+| Could not load models for `{name}`.`{name2}` | Не удалось загрузить модели `{name}`.`{name2}` |
+| Could not load models for `{name}`: the machine is offline. Check that it is awake, online and running Cloudroom, then try again. | Не удалось загрузить модели `{name}`: машина не в сети. Проверь, что она не спит, в сети и на ней запущен Cloudroom, и повтори. |
+| Could not load models for `{name}`: the machine is suspended. Resume it in Settings → Machines, then try again. | Не удалось загрузить модели `{name}`: машина приостановлена. Возобнови её в «Настройки → Машины» и повтори. |
+| Could not load `{name}` models. | Не удалось загрузить модели `{name}`. |
+| Couldn't find the machine to log in to `{name}`. Try again in a moment. | Не удалось найти машину для входа в `{name}`. Повтори чуть позже. |
+| Its error: `{name}` | Ошибка: `{name}` |
+| Needs `{n}` GB+ RAM (this computer has `{n2}` GB) | Нужно `{n}`+ ГБ ОЗУ (на этом компьютере `{n2}` ГБ) |
+| Retry loading `{name}` models | Повторить загрузку моделей `{name}` |
+| Still signed out of `{name}`. | Вход в `{name}` всё ещё не выполнен. |
+| Timed out loading models for `{name}`.`{name2}` | Время загрузки моделей `{name}` истекло.`{name2}` |
+| Update `{name}` to get `{name2}` models. | Обнови `{name}`, чтобы получить модели `{name2}`. |
+| `{name}` is unavailable because its provider plugin failed to load. | `{name}` недоступен: не загрузился плагин провайдера. |
+| `{n}` min left | Осталось `{n}` мин |
+| `{name}` sign-in was closed before it finished. If you're still signed out, sign in again and keep this window open until it closes by itself. | Окно входа `{name}` закрылось до завершения. Если вход не выполнен, войди снова и не закрывай окно, пока оно не закроется само. |
+| `{name}` still returned no models. | `{name}` по-прежнему не вернул моделей. |
+| `{n}`h `{n2}`m left | Осталось `{n}` ч `{n2}` мин |
+| `{n}`s left | Осталось `{n}` с |
+| Put this site online for `{name}` | Выложить этот сайт в сеть для `{name}` |
+| Update the live site `{name}` | Обнови опубликованный сайт `{name}` |
+| `{name}`. Take it down any time. | `{name}`. Снять с публикации можно в любой момент. |
+| Any thread can use it`{name}` | Доступен любому треду`{name}` |
+| Saving `{n}`% | Сохранение `{n}`% |
+| `{n}` Cloud Credits left | Осталось `{n}` Cloud Credits |
+| `{n}` of `{n2}` Cloud Credits left | Осталось `{n}` из `{n2}` Cloud Credits |
+| Add `{name}` back | Вернуть `{name}` |
+| Agent hours · `{n}`d | Часы агентов · `{n}` дн. |
+| All `{n}` repos… | Все репозитории (`{n}`)… |
+| Cloud Credits wave: `{name}` | Волна Cloud Credits: `{name}` |
+| Compared with the `{n}` days before | **1, 21, 31:** По сравнению с предыдущими `{n}` днем<br>**2, 3, 4:** По сравнению с предыдущими `{n}` днями<br>**0, 5, 6, 0.5:** По сравнению с предыдущими `{n}` днями |
+| Couldn't refresh right now — showing cached data from `{name}`. | Не удалось обновить — показаны кэшированные данные от `{name}`. |
+| Credits · `{name}` | Кредиты · `{name}` |
+| Default opener for .`{name}` files | Чем открывать файлы .`{name}` |
+| Export `{n}` chat<br>Export `{n}` chats | **1, 21, 31:** Экспортировать `{n}` чат<br>**2, 3, 4:** Экспортировать `{n}` чата<br>**0, 5, 6, 0.5:** Экспортировать `{n}` чатов |
+| Exporting `{n}` chats… | **1, 21, 31:** Экспорт `{n}` чата…<br>**2, 3, 4:** Экспорт `{n}` чатов…<br>**0, 5, 6, 0.5:** Экспорт `{n}` чатов… |
+| Import all `{n}` | Импортировать все (`{n}`) |
+| It runs a program or uses a folder that only `{name}` has. | Он запускает программу или использует папку, которые есть только на `{name}`. |
+| Last copied to the cloud: `{name}`. | Последнее копирование в облако: `{name}`. |
+| Last `{n}` days | **1, 21, 31:** Последний `{n}` день<br>**2, 3, 4:** Последние `{n}` дня<br>**0, 5, 6, 0.5:** Последние `{n}` дней |
+| Looking for MCP servers on `{name}`… | Поиск MCP-серверов на `{name}`… |
+| Looking for skills on `{name}`… | Поиск навыков на `{name}`… |
+| Not connected. Found `{name}` on `{name2}`. | Не подключено. Найдено: `{name}` на `{name2}`. |
+| Prompts · `{name}` | Промпты · `{name}` |
+| Remove `{name}` from Cloudroom? | Убрать `{name}` из Cloudroom? |
+| Runs · `{name}` | Запуски · `{name}` |
+| Search `{n}` cloud skills… | **1, 21, 31:** Поиск по `{n}` облачному навыку…<br>**2, 3, 4:** Поиск по `{n}` облачным навыкам…<br>**0, 5, 6, 0.5:** Поиск по `{n}` облачным навыкам… |
+| Search `{n}` skills… | **1, 21, 31:** Поиск по `{n}` навыку…<br>**2, 3, 4:** Поиск по `{n}` навыкам…<br>**0, 5, 6, 0.5:** Поиск по `{n}` навыкам… |
+| Set Archive thread to `{name}` | Назначить «Тред в архив» на `{name}` |
+| Showing the top `{n}` of `{n2}` matches. Narrow your search to see the rest. | Показаны первые `{n}` из `{n2}` совпадений. Уточни поиск, чтобы увидеть остальные. |
+| Showing `{n}` of `{n2}` | Показано `{n}` из `{n2}` |
+| Skills could not be copied to the cloud: `{name}` | Не удалось скопировать навыки в облако: `{name}` |
+| These `{n}` repos | **1, 21, 31:** Этот `{n}` репозиторий<br>**2, 3, 4:** Эти `{n}` репозитория<br>**0, 5, 6, 0.5:** Эти `{n}` репозиториев |
+| Your prompts · `{name}` | Твои промпты · `{name}` |
+| `{n}` Local · `{n2}` Cloud · archived included | Локально: `{n}` · Облако: `{n2}` · включая архив |
+| `{n}` credits | **1, 21, 31:** `{n}` кредит<br>**2, 3, 4:** `{n}` кредита<br>**0, 5, 6, 0.5:** `{n}` кредитов |
+| `{name}` keeps unused cloud threads `{name2}`. `{name3}` keeps them up to `{name4}`. | `{name}` хранит неиспользуемые облачные треды `{name2}`. `{name3}` хранит их до `{name4}`. |
+| `{n}` over pace | Выше темпа: `{n}` |
+| `{name}` starts when the install before it finishes. | `{name}` начнётся после предыдущей установки. |
+| `{name}` `{name2}`. On a slow connection this can take several minutes. Keep Cloudroom open until it finishes. | `{name}` `{name2}`. На медленном соединении это может занять несколько минут. Не закрывай Cloudroom до завершения. |
+| `{name}` · `{name2}` limit | `{name}` · лимит `{name2}` |
+| `{name}`'s MCP servers from Claude Code and Codex. Click one to add it to this Cloud environment. | MCP-серверы `{name}` из Claude Code и Codex. Нажми на сервер, чтобы добавить его в это облачное окружение. |
+| `{name}`: `{n}` credits | **1, 21, 31:** `{name}`: `{n}` кредит<br>**2, 3, 4:** `{name}`: `{n}` кредита<br>**0, 5, 6, 0.5:** `{name}`: `{n}` кредитов |
+| `{name}`: `{n}` runs | **1, 21, 31:** `{name}`: `{n}` запуск<br>**2, 3, 4:** `{name}`: `{n}` запуска<br>**0, 5, 6, 0.5:** `{name}`: `{n}` запусков |
+| `{name}`: `{n}`h agents (`{n2}`h local, `{n3}`h cloud), `{n4}`h you | `{name}`: агенты `{n}` ч (`{n2}` ч локально, `{n3}` ч в облаке), ты `{n4}` ч |
+| Retrying `{name}` daemon update | Повторное обновление демона `{name}` |
+| Your browser didn't open. Paste this link into any browser: `{name}` | Браузер не открылся. Вставь эту ссылку в любой браузер: `{name}` |
+| Day `{n}` with Cloudroom | `{n}`-й день с Cloudroom |
+| Moves to `{name}` when this turn ends | Переместится в `{name}` после этого хода |
+| About `{n}`% | Около `{n}`% |
+| Anthropic's safety filter blocked `{name}` | Фильтр безопасности Anthropic заблокировал: `{name}` |
+| Bridged · `{name}` | Переведен по мосту · `{name}` |
+| CPU maxed out for `{n}` minutes | **1, 21, 31:** CPU загружен полностью уже `{n}` минуту<br>**2, 3, 4:** CPU загружен полностью уже `{n}` минуты<br>**0, 5, 6, 0.5:** CPU загружен полностью уже `{n}` минут |
+| Cleared `{n}` GB of caches and builds. | Очищено `{n}` ГБ кэшей и сборок. |
+| Copy commit `{name}` SHA | Копировать SHA коммита `{name}` |
+| Goal · `{name}` | Цель · `{name}` |
+| Internet dropped `{n}` times in 15 min | **1, 21, 31:** Интернет пропадал `{n}` раз за 15 мин<br>**2, 3, 4:** Интернет пропадал `{n}` раза за 15 мин<br>**0, 5, 6, 0.5:** Интернет пропадал `{n}` раз за 15 мин |
+| Moved `{name}` to Cloud Storage. That freed `{n}` GB. | `{name}` перемещено в облачное хранилище. Освободилось `{n}` ГБ. |
+| Moving to Cloud failed (HTTP `{n}`). | Не удалось перенести в облако (HTTP `{n}`). |
+| No refusals · `{name}` | Без отказов · `{name}` |
+| Only `{n}` GB of caches and builds to clear. The rest of the disk is other files. | Очистить можно только `{n}` ГБ кэшей и сборок. Остальное на диске — другие файлы. |
+| Scroll to your message: `{name}` | Прокрутить к твоему сообщению: `{name}` |
+| Sending chat · `{name}` | Отправка чата · `{name}` |
+| Slow upload (`{n}` Mbit/s). `{name}` | Медленная загрузка (`{n}` Мбит/с). `{name}` |
+| Teleporting to Local: `{name}` | Перенос локально: `{name}` |
+| This agent stopped `{name}` while Cloudroom was closed | Агент остановился `{name}`, пока Cloudroom был закрыт |
+| This chat (`{n}`K tokens) is too big for this model. | Этот чат (`{n}`K токенов) слишком велик для этой модели. |
+| This chat uses `{n}`K tokens. | Этот чат занимает `{n}`K токенов. |
+| Uploading `{name}`. Keep your laptop online. | Загрузка `{name}`. Оставь ноутбук в сети. |
+| `{name}` (last known, cloud not reachable right now) | `{name}` (последние данные, облако сейчас недоступно) |
+| `{name}` disconnected. Waiting for reconnection... | `{name}`: соединение потеряно. Ждём переподключения... |
+| `{n}` min | `{n}` мин |
+| `{name}`: waiting for its computer | `{name}`: ждет свой компьютер |
+| Cloud Credits: `{name}` | Cloud Credits: `{name}` |
+| No Cloud Credits used`{name}`. | Cloud Credits не расходовались`{name}`. |
+| Open `{name}` (needs you) | Открыть `{name}` (ждет тебя) |
+| `{n}` awake | Активных: `{n}` |
+| `{n}` credits/hr | **1, 21, 31:** `{n}` кредит/ч<br>**2, 3, 4:** `{n}` кредита/ч<br>**0, 5, 6, 0.5:** `{n}` кредитов/ч |
+| `{n}` of `{n2}` agents done | Готово агентов: `{n}` из `{n2}` |
+| Add all `{n}` | Добавить все (`{n}`) |
+| Add `{name}` to Cloudroom | Добавить `{name}` в Cloudroom |
+| Added locally — Cloud skills sync from `{name}`. | Добавлено локально — облачные навыки синхронизируются из `{name}`. |
+| Appended after the global and `{name}` instructions. | Добавляются после общих инструкций и инструкций `{name}`. |
+| Appended after the global default for every `{name}` model. | Добавляются после общих инструкций для всех моделей `{name}`. |
+| Could not check `{name}` for updates | Не удалось проверить обновления `{name}` |
+| Could not check `{name}`: `{name2}`. | Не удалось проверить `{name}`: `{name2}`. |
+| Could not find the version to install: `{name}` | Не удалось найти версию для установки: `{name}` |
+| Failed to turn `{name}` plugin safe mode | Не удалось изменить безопасный режим плагинов: `{name}` |
+| If it fails, `{name}` comes back. | Если не получится, `{name}` вернётся. |
+| It couldn't start, so `{name}` and its data are back. | Запустить не удалось, поэтому `{name}` и его данные восстановлены. |
+| No `{name}` skills loaded yet. | Навыки `{name}` пока не загружены. |
+| Plugin list options: `{n}` type filters on | Параметры списка плагинов: включено фильтров по типу — `{n}` |
+| `{name}` doesn't run on this Cloudroom. You keep `{name2}`. | `{name}` не работает в этом Cloudroom. Остаётся `{name2}`. |
+| `{name}` is up to date | `{name}`: обновлений нет |
+| `{name}` isn’t compatible with this Cloudroom version. | `{name}` несовместим с этой версией Cloudroom. |
+| `{n}` plugin update available<br>`{n}` plugin updates available | **1, 21, 31:** Доступно `{n}` обновление плагинов<br>**2, 3, 4:** Доступно `{n}` обновления плагинов<br>**0, 5, 6, 0.5:** Доступно `{n}` обновлений плагинов |
+| `{n}` plugins | **1, 21, 31:** `{n}` плагин<br>**2, 3, 4:** `{n}` плагина<br>**0, 5, 6, 0.5:** `{n}` плагинов |
+| `{name}` · checking the version… | `{name}` · проверка версии… |
+| Image copied — press `{name}` in X for a full photo, or just post the link. | Картинка скопирована — нажми `{name}` в X для полного фото или просто опубликуй ссылку. |
+| Image copied — press `{name}` in X to attach it. | Картинка скопирована — нажми `{name}` в X, чтобы прикрепить её. |
+| Peak day: `{name}` · `{n}`h | Пиковый день: `{name}` · `{n}` ч |
+| Shown on the public board as @`{name}`. Click to switch to Anonymous. | В публичном рейтинге как @`{name}`. Нажми, чтобы стать анонимом. |
+| Slide `{n}` of 5 | Слайд `{n}` из 5 |
+| You sent them `{n}` prompts. | Ты отправил им промптов: `{n}`. |
+| Your rank · `{name}` | Твое место · `{name}` |
+| output tokens · `{n}` of `{n2}` | выходные токены · `{n}` из `{n2}` |
+| `{n}` agent hrs | `{n}` ч агентов |
+| `{n}` agents ran in the cloud. | **1, 21, 31:** `{n}` агент работал в облаке.<br>**2, 3, 4:** `{n}` агента работали в облаке.<br>**0, 5, 6, 0.5:** `{n}` агентов работали в облаке. |
+| `{n}` agents were started by other agents. | **1, 21, 31:** `{n}` агент был запущен другими агентами.<br>**2, 3, 4:** `{n}` агента были запущены другими агентами.<br>**0, 5, 6, 0.5:** `{n}` агентов были запущены другими агентами. |
+| `{n}` cached · `{n2}` fresh read | `{n}` из кэша · `{n2}` прочитано заново |
+| `{n}` of them ran in the cloud. | **1, 21, 31:** `{n}` из них работал в облаке.<br>**2, 3, 4:** `{n}` из них работали в облаке.<br>**0, 5, 6, 0.5:** `{n}` из них работали в облаке. |
+| `{n}` of them were started by other agents. | **1, 21, 31:** `{n}` из них был запущен другими агентами.<br>**2, 3, 4:** `{n}` из них были запущены другими агентами.<br>**0, 5, 6, 0.5:** `{n}` из них были запущены другими агентами. |
+| `{n}` of `{n2}` days. | `{n}` из `{n2}` дн. |
+| `{n}` written · `{n2}` read | `{n}` записано · `{n2}` прочитано |
+| `{n}` written · `{n2}` read · `{n3}` cached | `{n}` записано · `{n2}` прочитано · `{n3}` из кэша |
+| `{n}`h in cloud | `{n}` ч в облаке |
+| `{n}`h local · `{n2}`h cloud | `{n}` ч локально · `{n2}` ч в облаке |
+| `{n}`h to pass | `{n}` ч до обгона |
+| Showing `{name}`. You’re sitting at `{name2}`. | Показан `{name}`. Ты сидишь за `{name2}`. |
+| You’re looking at another `{name}` | Ты смотришь на другой `{name}` |
+| `{name}` can run threads now | `{name}` теперь может запускать треды |
+| `{name}` sign-in didn't finish. Try again. | Вход в `{name}` не завершен. Попробуй ещё раз. |
+| Cloudroom did not return a saved path for `{name}`. | Cloudroom не вернул путь сохранения для `{name}`. |
+| Woken by loop`{name}`: `{name2}` | Разбужен циклом`{name}`: `{name2}` |
+| `{name}` is out of capacity. | `{name}`: нет свободной мощности. |
+| Too large to display (`{n}` changed lines). | Слишком большой для показа (измененных строк: `{n}`). |
+| Approve `{name}` in your browser (1 of 2). This updates automatically. | Подтверди `{name}` в браузере (1 из 2). Обновится автоматически. |
+| Approve `{name}` once more in your browser for Cloud (2 of 2). | Подтверди `{name}` в браузере ещё раз для облака (2 из 2). |
+| Open `{name}` from Cloud Storage | Открыть `{name}` из облачного хранилища |
+| Run `{name}` with Claude Code instead, same prompt. | Запустить `{name}` через Claude Code с тем же промптом. |
+| Shell: `{name}` | Оболочка: `{name}` |
+| Still `{name}`. A slow connection can take several minutes. | Все ещё `{name}`. На медленном соединении это может занять несколько минут. |
+| The plugin form crashed. `{name}` to continue. | Форма плагина упала. `{name}`, чтобы продолжить. |
+| The plugin form is unavailable. `{name}` to continue. | Форма плагина недоступна. `{name}`, чтобы продолжить. |
+| Waiting for another `{name}` to finish… | Ожидание завершения другого `{name}`… |
+| Your `{n}` messages are saved. They run | Твои сообщения (`{n}`) сохранены. Они выполнятся |
+| `{n}` token limit | **1, 21, 31:** Лимит: `{n}` токен<br>**2, 3, 4:** Лимит: `{n}` токена<br>**0, 5, 6, 0.5:** Лимит: `{n}` токенов |
+| `{n}` warnings | **1, 21, 31:** `{n}` предупреждение<br>**2, 3, 4:** `{n}` предупреждения<br>**0, 5, 6, 0.5:** `{n}` предупреждений |
+| `{n}` windows | **1, 21, 31:** `{n}` окно<br>**2, 3, 4:** `{n}` окна<br>**0, 5, 6, 0.5:** `{n}` окон |
+| Preview not available for `{name}`. | Предпросмотр `{name}` недоступен. |
+| Archives `{n}` Cloud thread on every computer and stops their running work.<br>Archives `{n}` Cloud threads on every computer and stops their running work. | **1, 21, 31:** Отправит в архив `{n}` облачный тред на всех компьютерах и остановит их работу.<br>**2, 3, 4:** Отправит в архив `{n}` облачных треда на всех компьютерах и остановит их работу.<br>**0, 5, 6, 0.5:** Отправит в архив `{n}` облачных тредов на всех компьютерах и остановит их работу. |
+| At least `{n}` threads are running. | **1, 21, 31:** Выполняется как минимум `{n}` тред.<br>**2, 3, 4:** Выполняется как минимум `{n}` треда.<br>**0, 5, 6, 0.5:** Выполняется как минимум `{n}` тредов. |
+| Check \`room-cli thread show `{name}`\` and \`room-cli cloud thread-workspace `{name2}`\`, then copy any missing project files with \`room-cli vm push\`. | Проверь \`room-cli thread show `{name}`\` и \`room-cli cloud thread-workspace `{name2}`\`, затем скопируй недостающие файлы проекта через \`room-cli vm push\`. |
+| Cloud skills are synced from `{name}` | Облачные навыки синхронизируются из `{name}` |
+| Cloud skills now sync from `{name}` | Облачные навыки теперь синхронизируются из `{name}` |
+| Cloud skills switched to `{name}` | Облачные навыки переключены на `{name}` |
+| Cloudroom `{name}` is ready | Cloudroom `{name}` готов |
+| Could not load the Cloud thread (HTTP `{n}`). | Не удалось загрузить облачный тред (HTTP `{n}`). |
+| Could not move `{name}` to `{name2}`. | Не удалось переместить `{name}` в `{name2}`. |
+| Couldn't change `{name}` access. | Не удалось изменить доступ: `{name}`. |
+| Its threads go too, even archived ones. Your folder on disk stays.`{name}` You can't undo this. | Его треды тоже удалятся, даже архивные. Папка на диске останется.`{name}` Это нельзя отменить. |
+| Latest release request failed (`{n}`) | Не удалось запросить последний релиз (`{n}`) |
+| Skills on `{name}` won’t overwrite them. | Навыки на `{name}` их не перезапишут. |
+| The Cloudroom desktop app crashed`{name}` | Приложение Cloudroom для ПК упало`{name}` |
+| `{name}` Send the thread a message to retry. | `{name}` Отправь сообщение в тред, чтобы повторить. |
+| `{name}` connected via Cloudroom Connect. Review or sign out in Settings → Cloudroom Connect. | `{name}`: подключение через Cloudroom Connect. Проверить или выйти: Настройки → Cloudroom Connect. |
+| `{name}` isn't available in Cloud. Available under another provider: `{name2}`. | `{name}` недоступна в облаке. Есть у другого провайдера: `{name2}`. |
+| `{name}` isn't configured in Cloud. Pick a Cloud model, or sign in with \`opencode auth login\` or configure \~/.config/opencode/opencode.json(c) on your computer. | `{name}` не настроена в облаке. Выбери облачную модель, войди через \`opencode auth login\` или настрой \~/.config/opencode/opencode.json(c) на своём компьютере. |
+| `{name}` runs on your computer and can't be reached from Cloud. Switch to Local or pick a Cloud model. | `{name}` работает на твоём компьютере и недоступна из облака. Переключись на «Локально» или выбери облачную модель. |
+| `{name}` `{name2}` could not be merged safely. See .cloudroom/teleport/ for the cloud copies. | `{name}` `{name2}`: не удалось безопасно объединить. Облачные копии — в .cloudroom/teleport/. |
+| `{name}`. Disable that plugin to continue. | `{name}`. Отключи этот плагин, чтобы продолжить. |
+| Cloudroom plugin "`{name}`": `{name2}` | Плагин Cloudroom «`{name}`»: `{name2}` |
+| `{name}` is not supported in Cloudroom yet. | `{name}` пока не поддерживается в Cloudroom. |
+| Needs update · daemon protocol `{n}` · server protocol 249 | Нужно обновление · протокол демона `{n}` · протокол сервера 249 |
+| Branch: `{name}` | Ветка: `{name}` |
+| Limit reset — returned to `{name}` | Лимит сброшен — возврат на `{name}` |
+| No provider activity for `{n}`s after `{name}` | Провайдер не активен `{n}` с после `{name}` |
+| Raw event: `{name}` | Исходное событие: `{name}` |
+| Reconnecting... `{n}`/`{n2}` | Переподключение... `{n}`/`{n2}` |
+| Stopped — used `{name}`, over half of your computer's `{name2}` of memory | Остановлено — занято `{name}`: больше половины памяти компьютера (`{name2}`) |
+| `{name}` is not supported by this platform | `{name}` не поддерживается на этой платформе |
+| Add `{name}` account | Добавить аккаунт `{name}` |
+| Last checked `{name}` ago | Проверено `{name}` назад |
+| Usage last checked `{name}` ago | Расход проверен `{name}` назад |
+| `{name}` · Up to `{n}` Cloud Credits | `{name}` · До `{n}` Cloud Credits |
+| No manual compaction: `{name}`. | Нет ручного сжатия: `{name}`. |
+| Use a percent between `{n}`% and `{n2}`%, or leave blank. | Укажи процент от `{n}`% до `{n2}`% или оставь пустым. |
+| Use a token cap like 200k or 1m (`{n}`–10M), or leave blank. | Укажи лимит токенов, напр. 200k или 1m (`{n}`–10M), или оставь пустым. |
+| A rough share of your weekly `{name}` limit, from what this loop's runs usually use | Примерная доля недельного лимита `{name}` по обычному расходу запусков этого цикла |
+| Add to `{n}` repo<br>Add to `{n}` repos | **1, 21, 31:** Добавить в `{n}` репозиторий<br>**2, 3, 4:** Добавить в `{n}` репозитория<br>**0, 5, 6, 0.5:** Добавить в `{n}` репозиториев |
+| Add `{name}` to repos | Добавить `{name}` в репозитории |
+| After `{n}` failed runs: `{name}` | После неудачных запусков (`{n}`): `{name}` |
+| Checks `{name}`your repos for known CVEs and leaked keys. Computer checks are Mac only. Gives you 2 loops. | Проверяет `{name}`репозитории на известные CVE и утечки ключей. Проверка компьютера — только на Mac. Даёт 2 цикла. |
+| Couldn't change the priority: `{name}` | Не удалось изменить приоритет: `{name}` |
+| Couldn't save the review: `{name}` | Не удалось сохранить проверку: `{name}` |
+| Couldn't start fix thread: `{name}` | Не удалось запустить тред исправления: `{name}` |
+| Cron field out of range: `{name}` | Поле cron вне диапазона: `{name}` |
+| Enable `{n}` starter loops | Включить стартовые циклы (`{n}`) |
+| Enabled `{n}` loops. First runs requested. | Включено циклов: `{n}`. Первые запуски запрошены. |
+| Enter code `{name}` on OpenAI's page | Введи код `{name}` на странице OpenAI |
+| Error: `{name}` | Ошибка: `{name}` |
+| Every minute between `{name}` and `{name2}` | Каждую минуту с `{name}` до `{name2}` |
+| Every `{n}` hours | Каждые `{n}` ч |
+| Every `{n}` min | Каждые `{n}` мин |
+| Every `{n}` sec | Каждые `{n}` с |
+| Every `{n}`h | Каждые `{n}` ч |
+| Every `{n}`m | Каждые `{n}` мин |
+| Failed to delete loop: `{name}` | Не удалось удалить цикл: `{name}` |
+| Failed to update loop: `{name}` | Не удалось обновить цикл: `{name}` |
+| Invalid cron field: `{name}` | Неверное поле cron: `{name}` |
+| Last `{n}` runs | Последние запуски: `{n}` |
+| Loop saved, but its first run couldn’t start. `{name}` | Цикл сохранен, но первый запуск не начался. `{name}` |
+| Mark `{name}` reviewed | Отметить `{name}` проверенным |
+| No loops match "`{name}`". | Нет циклов по запросу "`{name}`". |
+| No loops that are off match "`{name}`". | Нет выключенных циклов по запросу "`{name}`". |
+| Priority `{name}` for `{name2}`. Change priority | Приоритет `{name}` для `{name2}`. Изменить приоритет |
+| Search `{n}` repos | Поиск по репозиториям (`{n}`) |
+| Starting `{n}` loops… | Запуск циклов (`{n}`)… |
+| Waiting: `{name}` | Ожидание: `{name}` |
+| `{n}` paused | `{n}` на паузе |
+| `{n}` picked | Выбрано: `{n}` |
+| `{n}` repos | Репозитории: `{n}` |
+| · `{n}`% on its own | · `{n}`% самостоятельно |
+| “`{name}`” and its run history will be permanently removed. | «`{name}`» и история запусков будут удалены навсегда. |
+| “`{name}`” will be permanently removed. | «`{name}`» будет удален навсегда. |
+| Agents can click and read your logged-in `{name}` tabs in the background without stealing focus. | Агенты могут нажимать и читать в фоне вкладки `{name}` с твоими входами, не перехватывая фокус. |
+| Copy manually: `{name}` | Скопируй вручную: `{name}` |
+| Lets agents click and read your logged-in `{name}` tabs in the background without stealing focus. | Позволяет агентам нажимать и читать в фоне вкладки `{name}` с твоими входами, не перехватывая фокус. |
+| Off in `{name}` · tick Allow at `{name2}` | Выключено в `{name}` · отметь «Allow» в `{name2}` |
+| Off · macOS blocks `{name}`'s debug port without it (requires reopening Cloudroom) | Выкл. · без этого macOS блокирует порт отладки `{name}` (нужно переоткрыть Cloudroom) |
+| On in `{name}` · ready for background tabs | Включено в `{name}` · фоновые вкладки доступны |
+| Unknown in `{name}` until Full Disk Access is on · tick Allow at `{name2}` | Неизвестно для `{name}`, пока нет полного доступа к диску · отметь «Allow» в `{name2}` |
+| `{name}` doesn't support background browser control. | `{name}` не поддерживает фоновое управление браузером. |
+| Keep a private relay connection open so you can use Cloudroom from your phone or another `{name}`, and share dev servers. | Держит приватное соединение через ретранслятор, чтобы пользоваться Cloudroom с телефона или другого `{name}` и делиться dev-серверами. |
+| Signed out `{n}` sessions. | Завершено сеансов: `{n}`. |
+| `{n}` remote devices | Удаленных устройств: `{n}` |
+| `{n}` signed in. | С выполненным входом: `{n}`. |
+| Compacts the Director's thread when context hits `{n}`% (`{n2}`%–`{n3}`%). | Сжимает тред Director, когда контекст достигает `{n}`% (`{n2}`%–`{n3}`%). |
+| Couldn't start: `{name}` | Не удалось запустить: `{name}` |
+| Every `{n}` minutes | Каждые `{n}` мин |
+| For `{n}` turns it only suggests a message. You say yes, or fix it. After that it acts on its own. | Ходов в режиме предложений: `{n}`. Он только предлагает сообщение, а ты соглашаешься или правишь. Потом действует сам. |
+| Last ping: `{name}` | Последний пинг: `{name}` |
+| Learning · `{n}` of `{n2}` | Обучение · `{n}` из `{n2}` |
+| Pauses at `{n}`% in any window when no 2nd account has headroom. | Встает на паузу на `{n}`% в любом окне, если нет второго аккаунта с запасом. |
+| Save `{n}` learning<br>Save `{n}` learnings | **1, 21, 31:** Сохранить `{n}` урок<br>**2, 3, 4:** Сохранить `{n}` урока<br>**0, 5, 6, 0.5:** Сохранить `{n}` уроков |
+| Stopped threads from the last `{n}` days (plus pinned) | Остановившиеся треды за последние `{n}` дн. (и закрепленные) |
+| Value `{n}` of `{n2}` | Значение `{n}` из `{n2}` |
+| `{n}` Cloud Credits | `{n}` Cloud Credits |
+| `{n}` acted · `{n2}` left for you | Действий: `{n}` · оставлено тебе: `{n2}` |
+| `{n}` for Director inference at current rates | `{n}` за инференс Director по текущим тарифам |
+| `{name}` it reads the threads that stopped. When the next step is obvious, it tells the agent. Real decisions stay with you. | `{name}` он читает остановившиеся треды. Когда следующий шаг очевиден, говорит агенту. Настоящие решения остаются за тобой. |
+| `{n}` learning<br>`{n}` learnings | **1, 21, 31:** `{n}` урок<br>**2, 3, 4:** `{n}` урока<br>**0, 5, 6, 0.5:** `{n}` уроков |
+| `{n}` left for you | Оставлено тебе: `{n}` |
+| `{n}` tokens · Director turns only | Токенов: `{n}` · только ходы Director |
+| `{name}`/turn · `{n}` tokens · Director turns only | `{name}`/ход · токенов: `{n}` · только ходы Director |
+| `{name}`: `{n}` tokens | `{name}`: токенов `{n}` |
+| Synced `{n}` items across `{n2}` repos | Синхронизировано элементов: `{n}`, репозиториев: `{n2}` |
+| Up to `{n}` credits/hr busy CPU | До `{n}` кредитов/ч при нагрузке CPU |
+| Up to `{n}`/hr busy CPU + `{n2}`/hr RAM | До `{n}`/ч при нагрузке CPU + `{n2}`/ч за RAM |
+| The `{name}` sleeps as usual. | `{name}` засыпает как обычно. |
+| Open `{name}` and discard your unsaved changes? | Открыть `{name}` и отбросить несохранённые изменения? |
+| Unable to load stylesheet `{name}` | Не удалось загрузить таблицу стилей `{name}` |
+| Make `{name}` a member? | Сделать `{name}` участником? |
+| Make `{name}` an admin? | Сделать `{name}` админом? |
+| They lose access to the team's system prompts and threads.`{name}` | Доступ к системным промптам и тредам команды будет потерян.`{name}` |
+| `{n}` team repos | Репозиториев команды: `{n}` |
+| `{name}`: name | `{name}`: название |
+| `{name}`: value | `{name}`: значение |
+| Account in use: `{name}` | Используемый аккаунт: `{name}` |
+| installing `{n}`% | установка `{n}`% |
+| `{n}` credits left | Осталось кредитов: `{n}` |
+| `{name}` is using usage credits | `{name}` расходует кредиты использования |
+| `{name}` on usage credits at API pricing | `{name}` на кредитах использования по ценам API |
+| How often to push `{name}` | Как часто пушить `{name}` |
+| `{n}` d ago | `{n}` дн назад |
+| `{n}` h ago | `{n}` ч назад |
+| `{n}` of `{n2}` shares used. | Использовано приглашений: `{n}` из `{n2}`. |
+| Last scan `{name}` · `{n}` scanned, `{n2}` unused, `{n3}` dupes | Последнее сканирование: `{name}` · проверено `{n}`, не используется `{n2}`, дубликатов `{n3}` |
+| “`{name}`” will be permanently removed`{name2}`. | «`{name}`» будет удален навсегда`{name2}`. |
+| Delete project "`{name}`" and all its tasks? | Удалить проект "`{name}`" и все его задачи? |
+| Delete `{name}`? This removes all comments and attachments. | Удалить `{name}`? Все комментарии и вложения тоже удалятся. |
+| Priority: `{name}` | Приоритет: `{name}` |
+| `{n}` active | Активных: `{n}` |
+| `{n}` active agent thread(s) | Активных тредов агентов: `{n}` |
+| `{n}` attachment(s) | Вложений: `{n}` |
+| Add wallpaper `{n}` | Добавить обои `{n}` |
+| Wallpaper `{n}` | Обои `{n}` |
+| `{name}` must be a whole number | `{name}`: нужно целое число |
+| `{name}` could not be turned on | Не удалось включить `{name}` |
+| `{name}` is still in Cloud Storage | `{name}` всё ещё в Cloud Storage |
+| Image request failed with `{name}` | Запрос изображения не удался: `{name}` |
+| Message #`{n}` | Сообщение #`{n}` |
+| Too big, `{n}`GB max | Слишком большой, макс. `{n}` ГБ |
+| Too big, `{n}`MB max | Слишком большой, макс. `{n}` МБ |
+| `{n}` messages | Сообщений: `{n}` |
+| Busy: `{name}` | Занят: `{name}` |
 
 ## Hints with the name their place shows
 
