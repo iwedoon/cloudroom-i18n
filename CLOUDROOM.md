@@ -6,11 +6,9 @@
 
 ## Установка
 
-Репозиторий приватный: на новом компьютере один раз войди в GitHub.
+Нужны git и npm.
 
 ```sh
-gh auth login
-gh auth setup-git
 room-cli plugin install "git:https://github.com/iwedoon/cloudroom-i18n.git@>=1.0.0"
 ```
 
